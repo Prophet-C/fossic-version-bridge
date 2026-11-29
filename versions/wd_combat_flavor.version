@@ -1,0 +1,12 @@
+{
+  "masterVersionFile": "https://raw.githubusercontent.com/Prophet-C/fossic-version-bridge/main/versions/wd_combat_flavor.version",
+  "modName": "wd_combat_flavor",
+  "modVersion": {
+    "major": "0",
+    "minor": "4",
+    "patch": "36"
+  },
+  "fossicThread": "https://www.fossic.org/thread-22212-1-1.html",
+  "fossicTitle": "[0.98][功能]战舰世界风味战斗",
+  "fossicOrigin": "original"
+}

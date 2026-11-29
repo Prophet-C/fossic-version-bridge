@@ -1,0 +1,12 @@
+{
+  "masterVersionFile": "https://raw.githubusercontent.com/Prophet-C/fossic-version-bridge/main/versions/colonyindustrysync.version",
+  "modName": "ColonyIndustrySync",
+  "modVersion": {
+    "major": "1",
+    "minor": "1",
+    "patch": "0"
+  },
+  "fossicThread": "https://www.fossic.org/thread-22214-1-1.html",
+  "fossicTitle": "多殖民地建筑同步",
+  "fossicOrigin": "original"
+}
