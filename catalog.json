@@ -1227,13 +1227,13 @@
   "id": "bpr_grand_expedition",
   "thread": "https://www.fossic.org/thread-21498-1-1.html",
   "forum": 46,
-  "title": "【0.98】【搜打撤】英仙座裂隙外 正式版 v1.2.5",
-  "edited": "2026-11-28 00:00",
-  "version": "1.2.5",
+  "title": "【0.98】【搜打撤】英仙座裂隙外 正式版 v1.2.6",
+  "edited": "2026-11-29 00:00",
+  "version": "1.2.6",
   "source": "api",
   "origin": "original",
-  "aid": 116150,
-  "download": "https://www.fossic.org/forum.php?mod=misc&action=moddownload&aid=116150"
+  "aid": 117237,
+  "download": "https://www.fossic.org/forum.php?mod=misc&action=moddownload&aid=117237"
  },
  "brain_interface": {
   "id": "brain_interface",
@@ -8489,11 +8489,11 @@
   "forum": 46,
   "title": "【0.98】物品等级/价值边框",
   "edited": "2026-10-30 00:00",
-  "version": "1.1.25",
+  "version": "1.0.0",
   "source": "api",
   "origin": "original",
-  "aid": 115772,
-  "download": "https://www.fossic.org/forum.php?mod=misc&action=moddownload&aid=115772"
+  "aid": 111170,
+  "download": "https://www.fossic.org/forum.php?mod=misc&action=moddownload&aid=111170"
  },
  "van sama woo": {
   "id": "Van sama Woo",
