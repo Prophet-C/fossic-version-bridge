@@ -2941,14 +2941,14 @@
  },
  "gmda": {
   "id": "GMDA",
-  "thread": "https://www.fossic.org/thread-7038-1-1.html",
+  "thread": "https://www.fossic.org/thread-22219-1-1.html",
   "forum": 60,
-  "title": "[0.9.5a][C]格里佩普和莫里亚蒂防卫局v0.9.9",
-  "edited": "2023-01-02 00:00",
-  "version": "0.9.9",
+  "title": "格里特派普和莫里亚蒂防卫局（GMDA）",
+  "edited": "2026-11-30 00:00",
+  "version": "0.9.9h",
   "source": "api",
   "origin": "repost",
-  "aid": null,
+  "aid": 117307,
   "download": null
  },
  "goat_aviation_bureau": {
@@ -6341,7 +6341,7 @@
   "forum": 71,
   "title": "【0.98a】【内容mod】StarCraft Fleet - 星际争霸舰队",
   "edited": "2026-11-26 00:00",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "source": "api",
   "origin": "original",
   "aid": 117114,
