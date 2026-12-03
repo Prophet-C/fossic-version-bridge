@@ -4727,6 +4727,15 @@
 "115491": {
 "error": "File is not a zip file"
 },
+"115518": {
+"mods": [
+{
+"id": "qsmx",
+"name": "深红科技",
+"version": "1.4.1"
+}
+]
+},
 "115536": {
 "error": "File is not a zip file"
 },
@@ -4914,6 +4923,25 @@
 }
 ]
 },
+"117048": {
+"mods": [
+{
+"id": "particleengine",
+"name": "Particle Engine",
+"version": "0.10.2"
+},
+{
+"id": "WideHorizonsContent",
+"name": "浩瀚银河 - 拓展内容",
+"version": "1.5.1d"
+},
+{
+"id": "WideHorizons",
+"name": "浩瀚银河",
+"version": "1.5.1d"
+}
+]
+},
 "117114": {
 "error": "File is not a zip file"
 },
@@ -4936,6 +4964,18 @@
 ]
 },
 "117322": {
+"error": "File is not a zip file"
+},
+"117414": {
+"mods": [
+{
+"id": "wyv_mirror",
+"name": "Mirror",
+"version": "1.5"
+}
+]
+},
+"117433": {
 "error": "File is not a zip file"
 }
 }
