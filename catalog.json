@@ -232,12 +232,12 @@
   "thread": "https://www.fossic.org/thread-22166-1-1.html",
   "forum": 71,
   "title": "【0.98】空战与制空权",
-  "edited": "2026-11-27 00:00",
-  "version": "0.9.2",
+  "edited": "2026-12-05 00:00",
+  "version": "0.9.3",
   "source": "api",
   "origin": "original",
-  "aid": 117162,
-  "download": "https://www.fossic.org/forum.php?mod=misc&action=moddownload&aid=117162"
+  "aid": 117603,
+  "download": "https://www.fossic.org/forum.php?mod=misc&action=moddownload&aid=117603"
  },
  "aitweaks": {
   "id": "aitweaks",
@@ -664,8 +664,8 @@
   "thread": "https://www.fossic.org/thread-21601-1-1.html",
   "forum": 46,
   "title": "【0.98】Asihn的地貌改造，空间建设和巨构建造",
-  "edited": "2026-12-01 00:00",
-  "version": "0.1.5.54",
+  "edited": "2026-12-04 00:00",
+  "version": "0.1.5.65",
   "source": "api",
   "origin": "original",
   "aid": 112874,
@@ -698,7 +698,7 @@
  "asteria_directorate": {
   "id": "asteria_directorate",
   "thread": "https://www.fossic.org/thread-21577-1-1.html",
-  "forum": 71,
+  "forum": 46,
   "title": "[0.98a/0.98.5a][高科][赏金][精英狼群] 菀星设计总局 - Alpha 测试",
   "edited": "2026-11-30 00:00",
   "version": "0.2.4",
@@ -2960,7 +2960,7 @@
   "version": "0.9.9h",
   "source": "api",
   "origin": "repost",
-  "aid": 117307,
+  "aid": 117596,
   "download": null
  },
  "goat_aviation_bureau": {
@@ -5571,13 +5571,13 @@
   "id": "pgr_babylonia",
   "thread": "https://www.fossic.org/thread-22249-1-1.html",
   "forum": 71,
-  "title": "[0.98a] 战双帕弥什：空中花园 (PGR: Babylonia) v0.1",
-  "edited": "2026-12-04 00:00",
-  "version": "0.2",
+  "title": "[0.98a] 战双帕弥什：空中花园 (PGR: Babylonia) v0.4",
+  "edited": "2026-12-05 00:00",
+  "version": "0.4",
   "source": "api",
   "origin": "original",
-  "aid": 117567,
-  "download": "https://www.fossic.org/forum.php?mod=misc&action=moddownload&aid=117567"
+  "aid": 117605,
+  "download": "https://www.fossic.org/forum.php?mod=misc&action=moddownload&aid=117605"
  },
  "phaseevasion": {
   "id": "PhaseEvasion",
