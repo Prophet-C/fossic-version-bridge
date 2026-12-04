@@ -1,0 +1,12 @@
+{
+  "masterVersionFile": "https://raw.githubusercontent.com/Prophet-C/fossic-version-bridge/main/versions/pgr_babylonia.version",
+  "modName": "pgr_babylonia",
+  "modVersion": {
+    "major": "0",
+    "minor": "2"
+  },
+  "directDownloadURL": "https://www.fossic.org/forum.php?mod=misc&action=moddownload&aid=117567",
+  "fossicThread": "https://www.fossic.org/thread-22249-1-1.html",
+  "fossicTitle": "[0.98a] 战双帕弥什：空中花园 (PGR: Babylonia) v0.1",
+  "fossicOrigin": "original"
+}
