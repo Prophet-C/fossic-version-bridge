@@ -1,0 +1,13 @@
+{
+  "masterVersionFile": "https://raw.githubusercontent.com/Prophet-C/fossic-version-bridge/main/versions/ba_all_scene_music.version",
+  "modName": "ba_all_scene_music",
+  "modVersion": {
+    "major": "1",
+    "minor": "0",
+    "patch": "0"
+  },
+  "directDownloadURL": "https://www.fossic.org/forum.php?mod=misc&action=moddownload&aid=117631",
+  "fossicThread": "https://www.fossic.org/thread-22255-1-1.html",
+  "fossicTitle": "断箭现代战争混合音乐包",
+  "fossicOrigin": "original"
+}
