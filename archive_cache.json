@@ -5001,5 +5001,26 @@
 },
 "117672": {
 "error": "File is not a zip file"
+},
+"117708": {
+"mods": [
+{
+"id": "jaydeepiracy",
+"name": "Jaydee 海盗 · 奇舰与秘闻",
+"version": "6.1.0"
+}
+]
+},
+"118067": {
+"mods": [
+{
+"id": "KGT2",
+"name": "~Konturga 的游戏调整 - XIII 扩展包",
+"version": "6.0.9"
+}
+]
+},
+"118094": {
+"error": "File is not a zip file"
 }
 }

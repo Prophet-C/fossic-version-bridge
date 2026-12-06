@@ -1,0 +1,12 @@
+{
+  "masterVersionFile": "https://raw.githubusercontent.com/Prophet-C/fossic-version-bridge/main/versions/kgt2.version",
+  "modName": "KGT2",
+  "modVersion": {
+    "major": "6",
+    "minor": "0",
+    "patch": "9"
+  },
+  "fossicThread": "https://www.fossic.org/thread-22269-1-1.html",
+  "fossicTitle": "[0.98] Kon's Multi-Pack v6.0.9 - 第13战斗群玩家阵营合集",
+  "fossicOrigin": "repost"
+}

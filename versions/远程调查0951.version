@@ -2,10 +2,11 @@
   "masterVersionFile": "https://raw.githubusercontent.com/Prophet-C/fossic-version-bridge/main/versions/%E8%BF%9C%E7%A8%8B%E8%B0%83%E6%9F%A50951.version",
   "modName": "远程调查0951",
   "modVersion": {
-    "major": "0",
-    "minor": "98a-rc8"
+    "major": "1",
+    "minor": "0",
+    "patch": "5"
   },
   "fossicThread": "https://www.fossic.org/thread-22260-1-1.html",
-  "fossicTitle": "远程调查0951版",
+  "fossicTitle": "【0.98】远程调查0951版",
   "fossicOrigin": "original"
 }
