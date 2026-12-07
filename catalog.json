@@ -3287,6 +3287,18 @@
   "aid": null,
   "download": null
  },
+ "hpst": {
+  "id": "hpst",
+  "thread": "https://www.fossic.org/thread-22268-1-1.html",
+  "forum": 60,
+  "title": "[0.98.5a/0.98a] 希洛克原型与哨站科技  v1.5.6",
+  "edited": "2026-12-07 00:00",
+  "version": "1.5.6",
+  "source": "api",
+  "origin": "repost",
+  "aid": 118062,
+  "download": "https://www.fossic.org/forum.php?mod=misc&action=moddownload&aid=118062"
+ },
  "hte": {
   "id": "hte",
   "thread": "https://www.fossic.org/thread-17571-1-1.html",
@@ -5531,6 +5543,18 @@
   "aid": 116330,
   "download": "https://www.fossic.org/forum.php?mod=misc&action=moddownload&aid=116330"
  },
+ "patchlib": {
+  "id": "patchlib",
+  "thread": "https://www.fossic.org/thread-22270-1-1.html",
+  "forum": 78,
+  "title": "[0.98.5a] PatchLib 1.1.2 — 运行时字节码补丁前置库",
+  "edited": "2026-12-07 00:00",
+  "version": "1.1.2",
+  "source": "api",
+  "origin": "repost",
+  "aid": 118086,
+  "download": "https://www.fossic.org/forum.php?mod=misc&action=moddownload&aid=118086"
+ },
  "pc": {
   "id": "PC",
   "thread": "https://www.fossic.org/thread-18064-1-1.html",
@@ -6316,12 +6340,12 @@
   "thread": "https://www.fossic.org/thread-21293-1-1.html",
   "forum": 60,
   "title": "[0.98]皇家杜鹃 v2.0.1",
-  "edited": "2026-10-08 00:00",
+  "edited": "2026-12-07 00:00",
   "version": "2.0.1",
   "source": "api",
   "origin": "repost",
-  "aid": null,
-  "download": null
+  "aid": 111299,
+  "download": "https://www.fossic.org/forum.php?mod=misc&action=moddownload&aid=111299"
  },
  "safetyoverrides_more": {
   "id": "SafetyOverrides_MORE",
@@ -6700,12 +6724,12 @@
   "thread": "https://www.fossic.org/thread-14340-1-1.html",
   "forum": 60,
   "title": "[前置] 图形前置 (GraphicsLib)",
-  "edited": "2026-10-31 00:00",
-  "version": "1.12.2",
+  "edited": "2026-11-26 00:00",
+  "version": "1.12.4",
   "source": "api",
   "origin": "repost",
-  "aid": 114689,
-  "download": "https://www.fossic.org/forum.php?mod=misc&action=moddownload&aid=114689"
+  "aid": 118100,
+  "download": "https://www.fossic.org/forum.php?mod=misc&action=moddownload&aid=118100"
  },
  "shadow_ships": {
   "id": "shadow_ships",
@@ -8943,8 +8967,8 @@
   "id": "witch_citadel_lotp",
   "thread": "https://www.fossic.org/thread-22119-1-1.html",
   "forum": 46,
-  "title": "【0.98】女巫秘城·旧日的遗产 [WthC·LotP] 1.0.1fix",
-  "edited": "2026-12-06 00:00",
+  "title": "【0.98】女巫秘城·旧日的遗产 [WthC·LotP] 1.0.1fix2",
+  "edited": "2026-12-07 00:00",
   "version": "1.0.1",
   "source": "api",
   "origin": "original",

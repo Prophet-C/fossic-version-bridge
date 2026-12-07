@@ -5011,6 +5011,15 @@
 }
 ]
 },
+"118062": {
+"mods": [
+{
+"id": "hpst",
+"name": "希洛克原型与哨站科技",
+"version": "1.5.6"
+}
+]
+},
 "118067": {
 "mods": [
 {
@@ -5020,7 +5029,25 @@
 }
 ]
 },
+"118086": {
+"mods": [
+{
+"id": "patchlib",
+"name": " ! PatchLib ! ",
+"version": "1.1.2"
+}
+]
+},
 "118094": {
 "error": "File is not a zip file"
+},
+"118100": {
+"mods": [
+{
+"id": "shaderLib",
+"name": "zz GraphicsLib",
+"version": "1.12.4"
+}
+]
 }
 }

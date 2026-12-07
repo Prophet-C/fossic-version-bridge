@@ -1,0 +1,13 @@
+{
+  "masterVersionFile": "https://raw.githubusercontent.com/Prophet-C/fossic-version-bridge/main/versions/patchlib.dl.version",
+  "modName": "patchlib",
+  "modVersion": {
+    "major": "1",
+    "minor": "1",
+    "patch": "2"
+  },
+  "directDownloadURL": "https://www.fossic.org/forum.php?mod=misc&action=moddownload&aid=118086",
+  "fossicThread": "https://www.fossic.org/thread-22270-1-1.html",
+  "fossicTitle": "[0.98.5a] PatchLib 1.1.2 — 运行时字节码补丁前置库",
+  "fossicOrigin": "repost"
+}

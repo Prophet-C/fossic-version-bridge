@@ -1,0 +1,13 @@
+{
+  "masterVersionFile": "https://raw.githubusercontent.com/Prophet-C/fossic-version-bridge/main/versions/hpst.dl.version",
+  "modName": "hpst",
+  "modVersion": {
+    "major": "1",
+    "minor": "5",
+    "patch": "6"
+  },
+  "directDownloadURL": "https://www.fossic.org/forum.php?mod=misc&action=moddownload&aid=118062",
+  "fossicThread": "https://www.fossic.org/thread-22268-1-1.html",
+  "fossicTitle": "[0.98.5a/0.98a] 希洛克原型与哨站科技  v1.5.6",
+  "fossicOrigin": "repost"
+}
