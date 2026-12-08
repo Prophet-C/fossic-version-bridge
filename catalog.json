@@ -663,13 +663,13 @@
   "id": "asihn",
   "thread": "https://www.fossic.org/thread-21601-1-1.html",
   "forum": 46,
-  "title": "【0.98】Asihn的地貌改造，空间建设和巨构建造",
-  "edited": "2026-12-06 00:00",
-  "version": "0.1.5.74",
+  "title": "【0.98-0.985】Asihn的地貌改造，空间建设和巨构建造",
+  "edited": "2026-12-08 00:00",
+  "version": "0.1.5.91",
   "source": "api",
   "origin": "original",
-  "aid": 112874,
-  "download": "https://www.fossic.org/forum.php?mod=misc&action=moddownload&aid=112874"
+  "aid": 118407,
+  "download": "https://www.fossic.org/forum.php?mod=misc&action=moddownload&aid=118407"
  },
  "assisted_driving": {
   "id": "assisted_driving",
@@ -2044,8 +2044,8 @@
   "thread": "https://www.fossic.org/thread-21744-1-1.html",
   "forum": 71,
   "title": "【0.98a/0.97a】人之领最高指挥部特遣舰队 Domain Taskforce",
-  "edited": "2026-10-29 00:00",
-  "version": "2.9.6",
+  "edited": "2026-12-08 00:00",
+  "version": "3.7.0",
   "source": "api",
   "origin": "original",
   "aid": 113750,
@@ -2752,8 +2752,8 @@
   "thread": "https://www.fossic.org/thread-20142-1-1.html",
   "forum": 46,
   "title": "[0.98]狐狐船包！(移动殖民地！)",
-  "edited": "2026-12-06 00:00",
-  "version": "1.5.8101",
+  "edited": "2026-12-08 00:00",
+  "version": "1.5.82",
   "source": "api",
   "origin": "original",
   "aid": 80642,
@@ -3586,6 +3586,18 @@
   "origin": "original",
   "aid": 107537,
   "download": null
+ },
+ "jaa": {
+  "id": "jaa",
+  "thread": "https://www.fossic.org/thread-22280-1-1.html",
+  "forum": 60,
+  "title": "JAA.Jackundor的武器包",
+  "edited": "2026-12-08 00:00",
+  "version": "0.5.0",
+  "source": "api",
+  "origin": "repost",
+  "aid": 118399,
+  "download": "https://www.fossic.org/forum.php?mod=misc&action=moddownload&aid=118399"
  },
  "jadeite_design": {
   "id": "Jadeite_design",
@@ -4887,7 +4899,7 @@
   "id": "navarchy_of_tania",
   "thread": "https://www.fossic.org/thread-21064-1-1.html",
   "forum": 60,
-  "title": "[0.98]塔尼亚海权领 v1.4.0",
+  "title": "[0.98/0.985]塔尼亚海权领 v1.4.0",
   "edited": "2026-12-08 00:00",
   "version": "1.4.0",
   "source": "api",
@@ -5387,6 +5399,18 @@
   "aid": null,
   "download": null
  },
+ "orion-friedberg-union_jackundor": {
+  "id": "orion-friedberg-union_jackundor",
+  "thread": "https://www.fossic.org/thread-22279-1-1.html",
+  "forum": 60,
+  "title": "猎户座-弗里德伯格联盟",
+  "edited": "2026-12-08 00:00",
+  "version": "0.98a-RC5",
+  "source": "api",
+  "origin": "repost",
+  "aid": null,
+  "download": null
+ },
  "ork": {
   "id": "ORK",
   "thread": "https://www.fossic.org/thread-12954-1-1.html",
@@ -5627,17 +5651,29 @@
   "aid": null,
   "download": null
  },
+ "pgr_animated_portraits": {
+  "id": "pgr_animated_portraits",
+  "thread": "https://www.fossic.org/thread-22281-1-1.html",
+  "forum": 71,
+  "title": "[0.98a][美化] 战双帕弥什：动态头像引擎 v0.2（18女角色真动态/零前置）",
+  "edited": "2026-12-08 00:00",
+  "version": "0.2.0",
+  "source": "api",
+  "origin": "original",
+  "aid": null,
+  "download": null
+ },
  "pgr_babylonia": {
   "id": "pgr_babylonia",
   "thread": "https://www.fossic.org/thread-22249-1-1.html",
   "forum": 71,
-  "title": "[0.98a] 战双帕弥什：空中花园 (PGR: Babylonia) v0.7",
-  "edited": "2026-12-07 00:00",
-  "version": "0.7",
+  "title": "[0.98a] 战双帕弥什：空中花园 (PGR: Babylonia) v0.8",
+  "edited": "2026-12-08 00:00",
+  "version": "0.8",
   "source": "api",
   "origin": "original",
-  "aid": 118094,
-  "download": "https://www.fossic.org/forum.php?mod=misc&action=moddownload&aid=118094"
+  "aid": 118371,
+  "download": "https://www.fossic.org/forum.php?mod=misc&action=moddownload&aid=118371"
  },
  "phaseevasion": {
   "id": "PhaseEvasion",
@@ -7091,6 +7127,18 @@
   "aid": 113881,
   "download": null
  },
+ "ss_mp_client": {
+  "id": "ss_mp_client",
+  "thread": "https://www.fossic.org/thread-22283-1-1.html",
+  "forum": 71,
+  "title": "[0.98a-RC8] Starsector 多人实时联机 Mod (SS-MP) v0.1 - 战役合作/特遣队/PVP",
+  "edited": "2026-12-09 00:00",
+  "version": "0.1",
+  "source": "api",
+  "origin": "original",
+  "aid": null,
+  "download": null
+ },
  "ssa": {
   "id": "ssa",
   "thread": "https://www.fossic.org/thread-17538-1-1.html",
@@ -8440,12 +8488,12 @@
   "thread": "https://www.fossic.org/thread-22067-1-1.html",
   "forum": 71,
   "title": "[0.98][UNGP规则拓展]URS-设备不友好型重生规则拓展",
-  "edited": "2026-11-17 00:00",
+  "edited": "2026-12-08 00:00",
   "version": "0.0.3",
   "source": "api",
   "origin": "original",
   "aid": 116091,
-  "download": "https://www.fossic.org/forum.php?mod=misc&action=moddownload&aid=116091"
+  "download": null
  },
  "ungp_previouslife": {
   "id": "UNGP_PreviousLife",

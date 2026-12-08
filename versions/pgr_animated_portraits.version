@@ -1,0 +1,12 @@
+{
+  "masterVersionFile": "https://raw.githubusercontent.com/Prophet-C/fossic-version-bridge/main/versions/pgr_animated_portraits.version",
+  "modName": "pgr_animated_portraits",
+  "modVersion": {
+    "major": "0",
+    "minor": "2",
+    "patch": "0"
+  },
+  "fossicThread": "https://www.fossic.org/thread-22281-1-1.html",
+  "fossicTitle": "[0.98a][美化] 战双帕弥什：动态头像引擎 v0.2（18女角色真动态/零前置）",
+  "fossicOrigin": "original"
+}

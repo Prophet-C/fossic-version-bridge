@@ -1,0 +1,11 @@
+{
+  "masterVersionFile": "https://raw.githubusercontent.com/Prophet-C/fossic-version-bridge/main/versions/ss_mp_client.version",
+  "modName": "ss_mp_client",
+  "modVersion": {
+    "major": "0",
+    "minor": "1"
+  },
+  "fossicThread": "https://www.fossic.org/thread-22283-1-1.html",
+  "fossicTitle": "[0.98a-RC8] Starsector 多人实时联机 Mod (SS-MP) v0.1 - 战役合作/特遣队/PVP",
+  "fossicOrigin": "original"
+}

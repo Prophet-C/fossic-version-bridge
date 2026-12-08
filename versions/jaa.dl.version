@@ -1,0 +1,13 @@
+{
+  "masterVersionFile": "https://raw.githubusercontent.com/Prophet-C/fossic-version-bridge/main/versions/jaa.dl.version",
+  "modName": "jaa",
+  "modVersion": {
+    "major": "0",
+    "minor": "5",
+    "patch": "0"
+  },
+  "directDownloadURL": "https://www.fossic.org/forum.php?mod=misc&action=moddownload&aid=118399",
+  "fossicThread": "https://www.fossic.org/thread-22280-1-1.html",
+  "fossicTitle": "JAA.Jackundor的武器包",
+  "fossicOrigin": "repost"
+}
