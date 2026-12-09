@@ -1,0 +1,12 @@
+{
+  "masterVersionFile": "https://raw.githubusercontent.com/Prophet-C/fossic-version-bridge/main/versions/ak_dynamic_portraits.version",
+  "modName": "ak_dynamic_portraits",
+  "modVersion": {
+    "major": "1",
+    "minor": "0"
+  },
+  "directDownloadURL": "https://www.fossic.org/forum.php?mod=misc&action=moddownload&aid=118452",
+  "fossicThread": "https://www.fossic.org/thread-22275-1-1.html",
+  "fossicTitle": "[0.98a]明日方舟动态头像包",
+  "fossicOrigin": "original"
+}

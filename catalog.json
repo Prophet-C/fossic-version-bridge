@@ -263,6 +263,18 @@
   "aid": null,
   "download": null
  },
+ "ak_dynamic_portraits": {
+  "id": "ak_dynamic_portraits",
+  "thread": "https://www.fossic.org/thread-22275-1-1.html",
+  "forum": 71,
+  "title": "[0.98a]明日方舟动态头像包",
+  "edited": "2026-12-09 00:00",
+  "version": "1.0",
+  "source": "api",
+  "origin": "original",
+  "aid": 118452,
+  "download": "https://www.fossic.org/forum.php?mod=misc&action=moddownload&aid=118452"
+ },
  "akari_vanilla_expansion": {
   "id": "akari_vanilla_expansion",
   "thread": "https://www.fossic.org/thread-22187-1-1.html",
@@ -610,6 +622,18 @@
   "origin": "original",
   "aid": 115491,
   "download": "https://www.fossic.org/forum.php?mod=misc&action=moddownload&aid=115491"
+ },
+ "armaa_pilotlink": {
+  "id": "armaa_pilotlink",
+  "thread": "https://www.fossic.org/thread-22292-1-1.html",
+  "forum": 71,
+  "title": "【098】远程驾驶链路（我将作为高达出击）",
+  "edited": "2026-12-09 00:00",
+  "version": "1.0.0(BETA)",
+  "source": "api",
+  "origin": "original",
+  "aid": 118449,
+  "download": null
  },
  "armor_supply": {
   "id": "armor_supply",
@@ -7131,7 +7155,7 @@
   "id": "ss_mp_client",
   "thread": "https://www.fossic.org/thread-22283-1-1.html",
   "forum": 71,
-  "title": "[0.98a-RC8] Starsector 多人实时联机 Mod (SS-MP) v0.1 - 战役合作/特遣队/PVP",
+  "title": "[0.98a-RC8] Starsector 多人实时联机 Mod (SS-MP) v0.1.1 - 战役合作/特遣队/PVP",
   "edited": "2026-12-09 00:00",
   "version": "0.1",
   "source": "api",
