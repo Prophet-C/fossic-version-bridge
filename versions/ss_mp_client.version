@@ -3,9 +3,10 @@
   "modName": "ss_mp_client",
   "modVersion": {
     "major": "0",
-    "minor": "1"
+    "minor": "1",
+    "patch": "2"
   },
   "fossicThread": "https://www.fossic.org/thread-22283-1-1.html",
-  "fossicTitle": "[0.98a-RC8] Starsector 多人实时联机 Mod (SS-MP) v0.1.1 - 战役合作/特遣队/PVP",
+  "fossicTitle": "[0.98a-RC8] Starsector 多人实时联机 Mod (SS-MP) v0.1.2 - 战役合作/特遣队/PVE",
   "fossicOrigin": "original"
 }
