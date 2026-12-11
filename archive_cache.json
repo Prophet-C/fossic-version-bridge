@@ -5088,5 +5088,17 @@
 },
 "118526": {
 "error": "File is not a zip file"
+},
+"118608": {
+"error": "File is not a zip file"
+},
+"118611": {
+"mods": [
+{
+"id": "dynamicbattlereinforcement",
+"name": "Dynamic Battle Reinforcement",
+"version": "0.23.6"
+}
+]
 }
 }

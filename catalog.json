@@ -2212,12 +2212,12 @@
   "thread": "https://www.fossic.org/thread-20895-1-1.html",
   "forum": 46,
   "title": "(0.98)Dynamic Battle Reinforcement（动态战斗增援）",
-  "edited": "2026-10-05 00:00",
-  "version": "0.23.5",
+  "edited": "2026-12-11 00:00",
+  "version": "0.23.6",
   "source": "api",
   "origin": "original",
-  "aid": 110956,
-  "download": "https://www.fossic.org/forum.php?mod=misc&action=moddownload&aid=110956"
+  "aid": 118611,
+  "download": "https://www.fossic.org/forum.php?mod=misc&action=moddownload&aid=118611"
  },
  "dynamictariffs": {
   "id": "dynamictariffs",
@@ -2890,6 +2890,18 @@
   "origin": "original",
   "aid": null,
   "download": null
+ },
+ "gate_foundry": {
+  "id": "gate_foundry",
+  "thread": "https://www.fossic.org/thread-22307-1-1.html",
+  "forum": 71,
+  "title": "[0.98.5a-RC9][星门重铸]GateFoundry",
+  "edited": "2026-12-11 00:00",
+  "version": "1.0.0",
+  "source": "api",
+  "origin": "original",
+  "aid": 118608,
+  "download": "https://www.fossic.org/forum.php?mod=misc&action=moddownload&aid=118608"
  },
  "general_weapons_corporation‌": {
   "id": "General_Weapons_Corporation‌",

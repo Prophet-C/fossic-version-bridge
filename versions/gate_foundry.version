@@ -1,0 +1,13 @@
+{
+  "masterVersionFile": "https://raw.githubusercontent.com/Prophet-C/fossic-version-bridge/main/versions/gate_foundry.version",
+  "modName": "gate_foundry",
+  "modVersion": {
+    "major": "1",
+    "minor": "0",
+    "patch": "0"
+  },
+  "directDownloadURL": "https://www.fossic.org/forum.php?mod=misc&action=moddownload&aid=118608",
+  "fossicThread": "https://www.fossic.org/thread-22307-1-1.html",
+  "fossicTitle": "[0.98.5a-RC9][星门重铸]GateFoundry",
+  "fossicOrigin": "original"
+}
