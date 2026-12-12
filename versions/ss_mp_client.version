@@ -3,9 +3,10 @@
   "modName": "ss_mp_client",
   "modVersion": {
     "major": "0",
-    "minor": "3"
+    "minor": "3",
+    "patch": "1"
   },
   "fossicThread": "https://www.fossic.org/thread-22283-1-1.html",
-  "fossicTitle": "[0.98a-RC8] Starsector 多人联机 SS-MP v0.3 - 无头战役服/多战场/悬赏",
+  "fossicTitle": "[0.98a-RC8] Starsector 多人联机 SS-MP v0.3.1 - 无头战役服/多战场/开服助手",
   "fossicOrigin": "original"
 }

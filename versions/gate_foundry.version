@@ -3,11 +3,11 @@
   "modName": "gate_foundry",
   "modVersion": {
     "major": "1",
-    "minor": "0",
+    "minor": "1",
     "patch": "0"
   },
-  "directDownloadURL": "https://www.fossic.org/forum.php?mod=misc&action=moddownload&aid=118608",
+  "directDownloadURL": "https://www.fossic.org/forum.php?mod=misc&action=moddownload&aid=118633",
   "fossicThread": "https://www.fossic.org/thread-22307-1-1.html",
-  "fossicTitle": "[0.98.5a-RC9][星门重铸]GateFoundry",
+  "fossicTitle": "[0.98.5a-RC9/0.98a-RC8][星门重铸]GateFoundry",
   "fossicOrigin": "original"
 }
