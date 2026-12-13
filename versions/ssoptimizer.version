@@ -1,0 +1,13 @@
+{
+  "masterVersionFile": "https://raw.githubusercontent.com/Prophet-C/fossic-version-bridge/main/versions/ssoptimizer.version",
+  "modName": "ssoptimizer",
+  "modVersion": {
+    "major": "0",
+    "minor": "2",
+    "patch": "0"
+  },
+  "directDownloadURL": "https://www.fossic.org/forum.php?mod=misc&action=moddownload&aid=118693",
+  "fossicThread": "https://www.fossic.org/thread-22112-1-1.html",
+  "fossicTitle": "[0.98a-RC8][优化] SSOptimizer - 探索极限优化 / Beta 测试",
+  "fossicOrigin": "original"
+}

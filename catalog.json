@@ -735,9 +735,9 @@
   "id": "asteroid_ship_expansion",
   "thread": "https://www.fossic.org/thread-21572-1-1.html",
   "forum": 71,
-  "title": "[0.98]陨石舰船拓展（11.27 一轮重置完成&amp;新护卫舰）",
-  "edited": "2026-11-27 00:00",
-  "version": "0.4.3",
+  "title": "[0.98]陨石舰船拓展（12.12 内容更新）",
+  "edited": "2026-12-12 00:00",
+  "version": "0.4.4",
   "source": "api",
   "origin": "original",
   "aid": 111521,
@@ -2416,7 +2416,7 @@
   "thread": "https://www.fossic.org/thread-21807-1-1.html",
   "forum": 46,
   "title": "[0.98/0.97]EVE总览与指挥(用于战斗和大地图)",
-  "edited": "2026-12-08 00:00",
+  "edited": "2026-12-13 00:00",
   "version": "1.2.3",
   "source": "api",
   "origin": "original",
@@ -5831,6 +5831,18 @@
   "aid": null,
   "download": null
  },
+ "portablecolony": {
+  "id": "PortableColony",
+  "thread": "https://www.fossic.org/thread-22315-1-1.html",
+  "forum": 71,
+  "title": "[0.98]随身殖民地！",
+  "edited": "2026-12-13 00:00",
+  "version": "1.2.0",
+  "source": "api",
+  "origin": "original",
+  "aid": 118656,
+  "download": null
+ },
  "portrait_changer": {
   "id": "portrait_changer",
   "thread": "https://www.fossic.org/thread-14001-1-1.html",
@@ -6052,12 +6064,12 @@
   "thread": "https://www.fossic.org/thread-20746-1-1.html",
   "forum": 46,
   "title": "[0.98]深红科技",
-  "edited": "2026-12-02 00:00",
-  "version": "1.4.1",
+  "edited": "2026-12-13 00:00",
+  "version": "1.4.2",
   "source": "api",
   "origin": "original",
-  "aid": 115518,
-  "download": "https://www.fossic.org/forum.php?mod=misc&action=moddownload&aid=115518"
+  "aid": null,
+  "download": null
  },
  "qualitycaptains": {
   "id": "QualityCaptains",
@@ -6496,7 +6508,7 @@
   "thread": "https://www.fossic.org/thread-22177-1-1.html",
   "forum": 71,
   "title": "【0.98a】【内容mod】StarCraft Fleet - 星际争霸舰队",
-  "edited": "2026-12-10 00:00",
+  "edited": "2026-12-13 00:00",
   "version": "1.0.6",
   "source": "api",
   "origin": "original",
@@ -7067,6 +7079,18 @@
   "aid": 85841,
   "download": "https://www.fossic.org/forum.php?mod=misc&action=moddownload&aid=85841"
  },
+ "smp_r3": {
+  "id": "smp_r3",
+  "thread": "https://www.fossic.org/thread-22319-1-1.html",
+  "forum": 71,
+  "title": "【0.98】偶尔同行 (SMP R3) — 独立生涯 + 共享大厅 + 联机战斗（Alpha）",
+  "edited": "2026-12-13 00:00",
+  "version": "0.0.2",
+  "source": "api",
+  "origin": "original",
+  "aid": 118689,
+  "download": "https://www.fossic.org/forum.php?mod=misc&action=moddownload&aid=118689"
+ },
  "snowfield_industries": {
   "id": "snowfield_industries",
   "thread": "https://www.fossic.org/thread-18774-1-1.html",
@@ -7198,6 +7222,18 @@
   "origin": "original",
   "aid": null,
   "download": null
+ },
+ "ssoptimizer": {
+  "id": "ssoptimizer",
+  "thread": "https://www.fossic.org/thread-22112-1-1.html",
+  "forum": 71,
+  "title": "[0.98a-RC8][优化] SSOptimizer - 探索极限优化 / Beta 测试",
+  "edited": "2026-12-12 00:00",
+  "version": "0.2.0",
+  "source": "api",
+  "origin": "original",
+  "aid": 118693,
+  "download": "https://www.fossic.org/forum.php?mod=misc&action=moddownload&aid=118693"
  },
  "ssv": {
   "id": "SSV",
@@ -8835,9 +8871,9 @@
   "id": "voyage_united",
   "thread": "https://www.fossic.org/thread-22215-1-1.html",
   "forum": 71,
-  "title": "【势力】远航联合&amp;殖民地建筑拓展0.1.1测试包（更新）",
-  "edited": "2026-12-03 00:00",
-  "version": "0.1.1",
+  "title": "【势力】远航联合&amp;殖民地建筑拓展0.1.1.1测试包（更新）",
+  "edited": "2026-12-13 00:00",
+  "version": "0.1.1.1",
   "source": "api",
   "origin": "original",
   "aid": null,

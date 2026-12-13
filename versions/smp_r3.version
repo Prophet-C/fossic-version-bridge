@@ -1,0 +1,13 @@
+{
+  "masterVersionFile": "https://raw.githubusercontent.com/Prophet-C/fossic-version-bridge/main/versions/smp_r3.version",
+  "modName": "smp_r3",
+  "modVersion": {
+    "major": "0",
+    "minor": "0",
+    "patch": "2"
+  },
+  "directDownloadURL": "https://www.fossic.org/forum.php?mod=misc&action=moddownload&aid=118689",
+  "fossicThread": "https://www.fossic.org/thread-22319-1-1.html",
+  "fossicTitle": "【0.98】偶尔同行 (SMP R3) — 独立生涯 + 共享大厅 + 联机战斗（Alpha）",
+  "fossicOrigin": "original"
+}
