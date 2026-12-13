@@ -1,0 +1,13 @@
+{
+  "masterVersionFile": "https://raw.githubusercontent.com/Prophet-C/fossic-version-bridge/main/versions/scavenger_expansion.version",
+  "modName": "scavenger_expansion",
+  "modVersion": {
+    "major": "0",
+    "minor": "4",
+    "patch": "3"
+  },
+  "directDownloadURL": "https://www.fossic.org/forum.php?mod=misc&action=moddownload&aid=118718",
+  "fossicThread": "https://www.fossic.org/thread-22326-1-1.html",
+  "fossicTitle": "[0.98]垃圾佬拓展",
+  "fossicOrigin": "original"
+}

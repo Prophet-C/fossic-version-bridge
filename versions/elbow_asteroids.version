@@ -1,0 +1,13 @@
+{
+  "masterVersionFile": "https://raw.githubusercontent.com/Prophet-C/fossic-version-bridge/main/versions/elbow_asteroids.version",
+  "modName": "elbow_asteroids",
+  "modVersion": {
+    "major": "1",
+    "minor": "0",
+    "patch": "4"
+  },
+  "directDownloadURL": "https://www.fossic.org/forum.php?mod=misc&action=moddownload&aid=118717",
+  "fossicThread": "https://www.fossic.org/thread-22325-1-1.html",
+  "fossicTitle": "[0.98] 肘击小行星",
+  "fossicOrigin": "original"
+}

@@ -2020,12 +2020,12 @@
   "thread": "https://www.fossic.org/thread-12826-1-1.html",
   "forum": 46,
   "title": "钻石之遗1.9",
-  "edited": "2026-04-10 00:00",
-  "version": "1.9",
+  "edited": "2026-12-14 00:00",
+  "version": "1.95",
   "source": "api",
   "origin": "original",
-  "aid": 68421,
-  "download": "https://www.fossic.org/forum.php?mod=misc&action=moddownload&aid=68421"
+  "aid": null,
+  "download": null
  },
  "dmodservices": {
   "id": "dmodservices",
@@ -2290,6 +2290,18 @@
   "origin": "repost",
   "aid": null,
   "download": null
+ },
+ "elbow_asteroids": {
+  "id": "elbow_asteroids",
+  "thread": "https://www.fossic.org/thread-22325-1-1.html",
+  "forum": 71,
+  "title": "[0.98] 肘击小行星",
+  "edited": "2026-12-12 00:00",
+  "version": "1.0.4",
+  "source": "api",
+  "origin": "original",
+  "aid": 118717,
+  "download": "https://www.fossic.org/forum.php?mod=misc&action=moddownload&aid=118717"
  },
  "eliteascension": {
   "id": "eliteascension",
@@ -5837,7 +5849,7 @@
   "forum": 71,
   "title": "[0.98]随身殖民地！",
   "edited": "2026-12-13 00:00",
-  "version": "1.2.0",
+  "version": "1.2.2",
   "source": "api",
   "origin": "original",
   "aid": 118656,
@@ -6527,6 +6539,18 @@
   "aid": null,
   "download": null
  },
+ "scavenger_expansion": {
+  "id": "scavenger_expansion",
+  "thread": "https://www.fossic.org/thread-22326-1-1.html",
+  "forum": 71,
+  "title": "[0.98]垃圾佬拓展",
+  "edited": "2026-12-13 00:00",
+  "version": "0.4.3",
+  "source": "api",
+  "origin": "original",
+  "aid": 118718,
+  "download": "https://www.fossic.org/forum.php?mod=misc&action=moddownload&aid=118718"
+ },
  "scavengertrading": {
   "id": "ScavengerTrading",
   "thread": "https://www.fossic.org/thread-9740-1-1.html",
@@ -7083,13 +7107,13 @@
   "id": "smp_r3",
   "thread": "https://www.fossic.org/thread-22319-1-1.html",
   "forum": 71,
-  "title": "【0.98】偶尔同行 (SMP R3) — 独立生涯 + 共享大厅 + 联机战斗（Alpha）",
+  "title": "【0.98】!!!v0.1.1 更新!!!偶尔同行— 独立生涯 + 共享大厅 + 联机战斗（Alpha）",
   "edited": "2026-12-13 00:00",
-  "version": "0.0.2",
+  "version": "0.1.1",
   "source": "api",
   "origin": "original",
-  "aid": 118689,
-  "download": "https://www.fossic.org/forum.php?mod=misc&action=moddownload&aid=118689"
+  "aid": 118723,
+  "download": "https://www.fossic.org/forum.php?mod=misc&action=moddownload&aid=118723"
  },
  "snowfield_industries": {
   "id": "snowfield_industries",
@@ -7229,7 +7253,7 @@
   "forum": 71,
   "title": "[0.98a-RC8][优化] SSOptimizer - 探索极限优化 / Beta 测试",
   "edited": "2026-12-12 00:00",
-  "version": "0.2.0",
+  "version": "0.2.2",
   "source": "api",
   "origin": "original",
   "aid": 118693,
@@ -9598,5 +9622,17 @@
   "origin": "original",
   "aid": null,
   "download": null
+ },
+ "？？。": {
+  "id": "？？。",
+  "thread": "https://www.fossic.org/thread-22330-1-1.html",
+  "forum": 71,
+  "title": "[斗兽区冠军]本mod的完全由智械龙娘二改自大莉老师的英仙座冠军",
+  "edited": "2026-12-13 00:00",
+  "version": "0.8.5",
+  "source": "api",
+  "origin": "original",
+  "aid": 118761,
+  "download": "https://www.fossic.org/forum.php?mod=misc&action=moddownload&aid=118761"
  }
 }
