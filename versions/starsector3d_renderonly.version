@@ -1,0 +1,13 @@
+{
+  "masterVersionFile": "https://raw.githubusercontent.com/Prophet-C/fossic-version-bridge/main/versions/starsector3d_renderonly.version",
+  "modName": "starsector3d_renderonly",
+  "modVersion": {
+    "major": "1",
+    "minor": "0",
+    "patch": "0"
+  },
+  "directDownloadURL": "https://www.fossic.org/forum.php?mod=misc&action=moddownload&aid=118833",
+  "fossicThread": "https://www.fossic.org/thread-22347-1-1.html",
+  "fossicTitle": "[0.98a-RC8] Starsector 3D 渲染版 —— 原版战斗的只读 3D 视角",
+  "fossicOrigin": "original"
+}
