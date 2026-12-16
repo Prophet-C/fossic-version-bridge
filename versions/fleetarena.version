@@ -1,0 +1,11 @@
+{
+  "masterVersionFile": "https://raw.githubusercontent.com/Prophet-C/fossic-version-bridge/main/versions/fleetarena.version",
+  "modName": "fleetarena",
+  "modVersion": {
+    "major": "0",
+    "minor": "98-RC8"
+  },
+  "fossicThread": "https://www.fossic.org/thread-22353-1-1.html",
+  "fossicTitle": "舰队竞技场",
+  "fossicOrigin": "original"
+}

@@ -3,9 +3,10 @@
   "modName": "internal_colony_trade_compensation",
   "modVersion": {
     "major": "1",
-    "minor": "0",
-    "patch": "0"
+    "minor": "1",
+    "patch": "1"
   },
+  "directDownloadURL": "https://www.fossic.org/forum.php?mod=misc&action=moddownload&aid=118867",
   "fossicThread": "https://www.fossic.org/thread-20497-1-1.html",
   "fossicTitle": "殖民地内部贸易补偿(在每月结算时，把玩家殖民地之间内部消化商品所对应的收入补进账",
   "fossicOrigin": "original"

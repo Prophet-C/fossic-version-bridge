@@ -1,0 +1,12 @@
+{
+  "masterVersionFile": "https://raw.githubusercontent.com/Prophet-C/fossic-version-bridge/main/versions/nomadark.version",
+  "modName": "NomadArk",
+  "modVersion": {
+    "major": "1",
+    "minor": "3",
+    "patch": "2"
+  },
+  "fossicThread": "https://www.fossic.org/thread-22315-1-1.html",
+  "fossicTitle": "[0.98]游牧方舟",
+  "fossicOrigin": "original"
+}
