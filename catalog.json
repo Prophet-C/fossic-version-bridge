@@ -23,6 +23,18 @@
   "aid": null,
   "download": null
  },
+ "&quot;id&quot;_ &quot;honeysuckle_group&quot;": {
+  "id": "&quot;id&quot;: &quot;honeysuckle_group&quot;",
+  "thread": "https://www.fossic.org/thread-22362-1-1.html",
+  "forum": 71,
+  "title": "0.98移动殖民地金银花集团",
+  "edited": "2026-12-16 00:00",
+  "version": "0.1.0",
+  "source": "api",
+  "origin": "original",
+  "aid": 118940,
+  "download": "https://www.fossic.org/forum.php?mod=misc&action=moddownload&aid=118940"
+ },
  "a111164_extendpack": {
   "id": "a111164_ExtendPack",
   "thread": "https://www.fossic.org/thread-1779-1-1.html",
@@ -1492,7 +1504,7 @@
   "thread": "https://www.fossic.org/thread-19521-1-1.html",
   "forum": 71,
   "title": "人物编辑器(只限于玩家，还有属于玩家的军官和执政官)",
-  "edited": "2026-08-21 00:00",
+  "edited": "2026-12-16 00:00",
   "version": "0.2.0",
   "source": "api",
   "origin": "original",
@@ -2692,7 +2704,7 @@
   "thread": "https://www.fossic.org/thread-22353-1-1.html",
   "forum": 71,
   "title": "舰队竞技场",
-  "edited": "2026-12-15 00:00",
+  "edited": "2026-12-16 00:00",
   "version": "0.98-RC8",
   "source": "api",
   "origin": "original",
@@ -2920,12 +2932,12 @@
   "thread": "https://www.fossic.org/thread-22307-1-1.html",
   "forum": 71,
   "title": "[0.98.5a-RC9/0.98a-RC8][星门重铸]GateFoundry",
-  "edited": "2026-12-12 00:00",
-  "version": "1.1.0",
+  "edited": "2026-12-16 00:00",
+  "version": "1.2.0",
   "source": "api",
   "origin": "original",
-  "aid": 118633,
-  "download": "https://www.fossic.org/forum.php?mod=misc&action=moddownload&aid=118633"
+  "aid": 118936,
+  "download": "https://www.fossic.org/forum.php?mod=misc&action=moddownload&aid=118936"
  },
  "general_weapons_corporation‌": {
   "id": "General_Weapons_Corporation‌",
@@ -3580,7 +3592,7 @@
   "thread": "https://www.fossic.org/thread-20497-1-1.html",
   "forum": 71,
   "title": "殖民地内部贸易补偿(在每月结算时，把玩家殖民地之间内部消化商品所对应的收入补进账",
-  "edited": "2026-07-26 00:00",
+  "edited": "2026-12-16 00:00",
   "version": "1.1.1",
   "source": "api",
   "origin": "original",
@@ -7271,17 +7283,29 @@
   "aid": null,
   "download": null
  },
+ "ssf": {
+  "id": "SSF",
+  "thread": "https://www.fossic.org/thread-22363-1-1.html",
+  "forum": 71,
+  "title": "[0.98]隐秘工厂SSF V0.11a",
+  "edited": "2026-12-16 00:00",
+  "version": "0.11a",
+  "source": "api",
+  "origin": "original",
+  "aid": 118930,
+  "download": "https://www.fossic.org/forum.php?mod=misc&action=moddownload&aid=118930"
+ },
  "ssoptimizer": {
   "id": "ssoptimizer",
   "thread": "https://www.fossic.org/thread-22112-1-1.html",
   "forum": 71,
   "title": "[0.98a-RC8][优化] SSOptimizer - 探索极限优化 / Beta 测试",
-  "edited": "2026-12-12 00:00",
-  "version": "0.2.2",
+  "edited": "2026-12-16 00:00",
+  "version": "0.2.3",
   "source": "api",
   "origin": "original",
-  "aid": 118693,
-  "download": "https://www.fossic.org/forum.php?mod=misc&action=moddownload&aid=118693"
+  "aid": null,
+  "download": null
  },
  "ssv": {
   "id": "SSV",
@@ -7371,12 +7395,12 @@
   "id": "starfg",
   "thread": "https://www.fossic.org/thread-22345-1-1.html",
   "forum": 71,
-  "title": "[0.98a-RC8][优化] StarFG 1.0.0｜高刷新率与战斗帧生成",
-  "edited": "2026-12-15 00:00",
-  "version": "1.0.0",
+  "title": "[0.98a / 0.985a][优化] StarFG 1.1.0｜高刷新率与战斗帧生成",
+  "edited": "2026-12-16 00:00",
+  "version": "1.1.0",
   "source": "api",
   "origin": "original",
-  "aid": 118827,
+  "aid": 118934,
   "download": null
  },
  "stargod233bgm": {
@@ -7469,7 +7493,7 @@
   "forum": 71,
   "title": "[0.98a-RC8] Starsector 3D 渲染版 —— 原版战斗的只读 3D 视角",
   "edited": "2026-12-15 00:00",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "source": "api",
   "origin": "original",
   "aid": 118833,
@@ -7573,15 +7597,27 @@
  },
  "stelnet": {
   "id": "stelnet",
+  "thread": "https://www.fossic.org/thread-3765-1-1.html",
+  "forum": 60,
+  "title": "[0.98a]星系检索网络[Stellar Networks]3.3.0",
+  "edited": "2025-07-29 00:00",
+  "version": "3.3.0",
+  "source": "api",
+  "origin": "repost",
+  "aid": null,
+  "download": null
+ },
+ "stelnet_route_buttons": {
+  "id": "stelnet_route_buttons",
   "thread": "https://www.fossic.org/thread-21642-1-1.html",
   "forum": 71,
-  "title": "【0.98a】星际检索网络 · 贸易航线按钮（功能补丁，非官方）",
-  "edited": "2026-10-21 00:00",
-  "version": "3.3.0-4",
+  "title": "【0.98a】星际检索网络 · 贸易航线按钮 0.1.2（独立附属 Mod）",
+  "edited": "2026-12-16 00:00",
+  "version": "0.1.2",
   "source": "api",
   "origin": "original",
-  "aid": 113342,
-  "download": "https://www.fossic.org/forum.php?mod=misc&action=moddownload&aid=113342"
+  "aid": 118927,
+  "download": "https://www.fossic.org/forum.php?mod=misc&action=moddownload&aid=118927"
  },
  "stop_remove_dmod": {
   "id": "stop_remove_dmod",
@@ -8158,6 +8194,18 @@
   "origin": "original",
   "aid": 112891,
   "download": "https://www.fossic.org/forum.php?mod=misc&action=moddownload&aid=112891"
+ },
+ "the_invisible_hand": {
+  "id": "the_invisible_hand",
+  "thread": "https://www.fossic.org/thread-22361-1-1.html",
+  "forum": 71,
+  "title": "[0.98.5a/0.98a] 无形的大手 The Invisible Hand：特遣队自动跑商 + 战利品派遣",
+  "edited": "2026-12-16 00:00",
+  "version": "2.1.0",
+  "source": "api",
+  "origin": "original",
+  "aid": null,
+  "download": null
  },
  "thediofieldchroniclepack": {
   "id": "thediofieldchroniclepack",

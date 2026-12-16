@@ -1,0 +1,13 @@
+{
+  "masterVersionFile": "https://raw.githubusercontent.com/Prophet-C/fossic-version-bridge/main/versions/stelnet_route_buttons.version",
+  "modName": "stelnet_route_buttons",
+  "modVersion": {
+    "major": "0",
+    "minor": "1",
+    "patch": "2"
+  },
+  "directDownloadURL": "https://www.fossic.org/forum.php?mod=misc&action=moddownload&aid=118927",
+  "fossicThread": "https://www.fossic.org/thread-21642-1-1.html",
+  "fossicTitle": "【0.98a】星际检索网络 · 贸易航线按钮 0.1.2（独立附属 Mod）",
+  "fossicOrigin": "original"
+}

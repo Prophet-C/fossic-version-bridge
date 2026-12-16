@@ -1,0 +1,12 @@
+{
+  "masterVersionFile": "https://raw.githubusercontent.com/Prophet-C/fossic-version-bridge/main/versions/the_invisible_hand.version",
+  "modName": "the_invisible_hand",
+  "modVersion": {
+    "major": "2",
+    "minor": "1",
+    "patch": "0"
+  },
+  "fossicThread": "https://www.fossic.org/thread-22361-1-1.html",
+  "fossicTitle": "[0.98.5a/0.98a] 无形的大手 The Invisible Hand：特遣队自动跑商 + 战利品派遣",
+  "fossicOrigin": "original"
+}
