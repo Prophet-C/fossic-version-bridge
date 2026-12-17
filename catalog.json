@@ -32,8 +32,8 @@
   "version": "0.1.0",
   "source": "api",
   "origin": "original",
-  "aid": 118977,
-  "download": "https://www.fossic.org/forum.php?mod=misc&action=moddownload&aid=118977"
+  "aid": 119027,
+  "download": "https://www.fossic.org/forum.php?mod=misc&action=moddownload&aid=119027"
  },
  "a111164_extendpack": {
   "id": "a111164_ExtendPack",
@@ -375,7 +375,7 @@
   "id": "AMC",
   "thread": "https://www.fossic.org/thread-21909-1-1.html",
   "forum": 71,
-  "title": "[0.98][势力]阿特拉斯军事工业 - 1.1.0 12.17更新",
+  "title": "[0.98][势力]阿特拉斯军事工业12.17更新 - 1.1.0",
   "edited": "2026-12-17 00:00",
   "version": "1.1.0",
   "source": "api",
@@ -1502,7 +1502,7 @@
  "character_editor": {
   "id": "character_editor",
   "thread": "https://www.fossic.org/thread-19521-1-1.html",
-  "forum": 71,
+  "forum": 46,
   "title": "人物编辑器(只限于玩家，还有属于玩家的军官和执政官)",
   "edited": "2026-12-16 00:00",
   "version": "0.2.0",
@@ -2212,24 +2212,24 @@
   "thread": "https://www.fossic.org/thread-20982-1-1.html",
   "forum": 46,
   "title": "（0.98）dynamicbattleflow（DBR附属：主动呼叫支援舰队和战役编辑）",
-  "edited": "2026-09-21 00:00",
-  "version": "0.2.1",
+  "edited": "2026-12-17 00:00",
+  "version": "0.3.1",
   "source": "api",
   "origin": "original",
-  "aid": 108211,
-  "download": "https://www.fossic.org/forum.php?mod=misc&action=moddownload&aid=108211"
+  "aid": 119019,
+  "download": "https://www.fossic.org/forum.php?mod=misc&action=moddownload&aid=119019"
  },
  "dynamicbattlereinforcement": {
   "id": "dynamicbattlereinforcement",
   "thread": "https://www.fossic.org/thread-20895-1-1.html",
   "forum": 46,
   "title": "(0.98)Dynamic Battle Reinforcement（动态战斗增援）",
-  "edited": "2026-12-11 00:00",
-  "version": "0.23.6",
+  "edited": "2026-12-17 00:00",
+  "version": "0.24.1",
   "source": "api",
   "origin": "original",
-  "aid": 118611,
-  "download": "https://www.fossic.org/forum.php?mod=misc&action=moddownload&aid=118611"
+  "aid": 119020,
+  "download": "https://www.fossic.org/forum.php?mod=misc&action=moddownload&aid=119020"
  },
  "dynamictariffs": {
   "id": "dynamictariffs",
