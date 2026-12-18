@@ -3515,6 +3515,18 @@
   "aid": 116195,
   "download": "https://www.fossic.org/forum.php?mod=misc&action=moddownload&aid=116195"
  },
+ "imperial_chancellor": {
+  "id": "imperial_chancellor",
+  "thread": "https://www.fossic.org/thread-22359-1-1.html",
+  "forum": 71,
+  "title": "【0.98a-RC8】帝国总理 Imperial Chancellor：战略层自动化框架（长期更新）",
+  "edited": "2026-12-18 00:00",
+  "version": "5.5.0-alpha1",
+  "source": "api",
+  "origin": "original",
+  "aid": 119033,
+  "download": "https://www.fossic.org/forum.php?mod=misc&action=moddownload&aid=119033"
+ },
  "imperium": {
   "id": "Imperium",
   "thread": "https://www.fossic.org/thread-3650-1-1.html",
