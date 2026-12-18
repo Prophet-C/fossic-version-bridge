@@ -32,8 +32,8 @@
   "version": "0.1.0",
   "source": "api",
   "origin": "original",
-  "aid": 119089,
-  "download": "https://www.fossic.org/forum.php?mod=misc&action=moddownload&aid=119089"
+  "aid": 119124,
+  "download": "https://www.fossic.org/forum.php?mod=misc&action=moddownload&aid=119124"
  },
  "a111164_extendpack": {
   "id": "a111164_ExtendPack",
@@ -3521,11 +3521,11 @@
   "forum": 71,
   "title": "【0.98a-RC8】帝国总理 Imperial Chancellor：战略层自动化框架（长期更新）",
   "edited": "2026-12-18 00:00",
-  "version": "5.5.0-rc1",
+  "version": "5.5.0-rc4",
   "source": "api",
   "origin": "original",
-  "aid": 119063,
-  "download": "https://www.fossic.org/forum.php?mod=misc&action=moddownload&aid=119063"
+  "aid": 119091,
+  "download": "https://www.fossic.org/forum.php?mod=misc&action=moddownload&aid=119091"
  },
  "imperium": {
   "id": "Imperium",
@@ -5368,12 +5368,12 @@
   "thread": "https://www.fossic.org/thread-20557-1-1.html",
   "forum": 46,
   "title": "建筑mod:oleg的小建筑",
-  "edited": "2026-12-06 00:00",
-  "version": "2.0",
+  "edited": "2026-12-19 00:00",
+  "version": "2.8",
   "source": "api",
   "origin": "original",
-  "aid": 83185,
-  "download": "https://www.fossic.org/forum.php?mod=misc&action=moddownload&aid=83185"
+  "aid": null,
+  "download": null
  },
  "omega_core_drop": {
   "id": "omega_core_drop",
@@ -6340,7 +6340,7 @@
   "thread": "https://www.fossic.org/thread-20994-1-1.html",
   "forum": 46,
   "title": "[0.985][0.98]装配界面重做",
-  "edited": "2026-12-07 00:00",
+  "edited": "2026-12-19 00:00",
   "version": "0.12.0",
   "source": "api",
   "origin": "original",
@@ -7407,12 +7407,12 @@
   "id": "starfg",
   "thread": "https://www.fossic.org/thread-22345-1-1.html",
   "forum": 71,
-  "title": "[0.98a / 0.985a][优化] StarFG 1.1.1｜高刷新率与战斗帧生成",
-  "edited": "2026-12-17 00:00",
-  "version": "1.1.1",
+  "title": "[0.98a / 0.985a][优化] StarFG 1.2.0｜高刷新率与战斗帧生成",
+  "edited": "2026-12-19 00:00",
+  "version": "1.2.0",
   "source": "api",
   "origin": "original",
-  "aid": 118954,
+  "aid": 119104,
   "download": null
  },
  "stargod233bgm": {
