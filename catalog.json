@@ -32,8 +32,8 @@
   "version": "0.1.0",
   "source": "api",
   "origin": "original",
-  "aid": 119027,
-  "download": "https://www.fossic.org/forum.php?mod=misc&action=moddownload&aid=119027"
+  "aid": 119089,
+  "download": "https://www.fossic.org/forum.php?mod=misc&action=moddownload&aid=119089"
  },
  "a111164_extendpack": {
   "id": "a111164_ExtendPack",
@@ -3521,11 +3521,11 @@
   "forum": 71,
   "title": "【0.98a-RC8】帝国总理 Imperial Chancellor：战略层自动化框架（长期更新）",
   "edited": "2026-12-18 00:00",
-  "version": "5.5.0-alpha1",
+  "version": "5.5.0-rc1",
   "source": "api",
   "origin": "original",
-  "aid": 119033,
-  "download": "https://www.fossic.org/forum.php?mod=misc&action=moddownload&aid=119033"
+  "aid": 119063,
+  "download": "https://www.fossic.org/forum.php?mod=misc&action=moddownload&aid=119063"
  },
  "imperium": {
   "id": "Imperium",
@@ -8211,9 +8211,9 @@
   "id": "the_invisible_hand",
   "thread": "https://www.fossic.org/thread-22361-1-1.html",
   "forum": 71,
-  "title": "[0.98.5a/0.98a] 无形的大手 The Invisible Hand：特遣队自动跑商 + 战利品派遣",
-  "edited": "2026-12-16 00:00",
-  "version": "2.1.0",
+  "title": "[0.98.5a/0.98a] 无形的大手 The Invisible Hand：特遣队自动跑商 + 高级物流",
+  "edited": "2026-12-18 00:00",
+  "version": "2.2.0",
   "source": "api",
   "origin": "original",
   "aid": null,
@@ -8994,6 +8994,18 @@
   "title": "[0.95a-0.95.1a][C](功能)可视化维修进度 Visualized Repair Progress 0.1.4",
   "edited": "2022-05-25 00:00",
   "version": "0.1.4",
+  "source": "api",
+  "origin": "original",
+  "aid": null,
+  "download": null
+ },
+ "void_beyond_retribution": {
+  "id": "void_beyond_retribution",
+  "thread": "https://www.fossic.org/thread-22368-1-1.html",
+  "forum": 71,
+  "title": "【0.98a-RC8】玩家专属舰-彼岸之剑.试玩版（滥强，仙人，特效轰炸警告）",
+  "edited": "2026-12-18 00:00",
+  "version": "0.98a-RC8",
   "source": "api",
   "origin": "original",
   "aid": null,
