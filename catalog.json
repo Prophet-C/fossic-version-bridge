@@ -2524,7 +2524,7 @@
   "thread": "https://www.fossic.org/thread-21803-1-1.html",
   "forum": 46,
   "title": "[0.98]更多界面增强",
-  "edited": "2026-11-23 00:00",
+  "edited": "2026-12-19 00:00",
   "version": "0.3.3",
   "source": "api",
   "origin": "original",
@@ -3520,12 +3520,12 @@
   "thread": "https://www.fossic.org/thread-22359-1-1.html",
   "forum": 71,
   "title": "【0.98a-RC8】帝国总理 Imperial Chancellor：战略层自动化框架（长期更新）",
-  "edited": "2026-12-18 00:00",
-  "version": "5.5.0-rc4",
+  "edited": "2026-12-19 00:00",
+  "version": "5.5.0-rc5",
   "source": "api",
   "origin": "original",
-  "aid": 119091,
-  "download": "https://www.fossic.org/forum.php?mod=misc&action=moddownload&aid=119091"
+  "aid": 119133,
+  "download": "https://www.fossic.org/forum.php?mod=misc&action=moddownload&aid=119133"
  },
  "imperium": {
   "id": "Imperium",
@@ -4702,6 +4702,18 @@
   "origin": "original",
   "aid": 114951,
   "download": "https://www.fossic.org/forum.php?mod=misc&action=moddownload&aid=114951"
+ },
+ "mj67mj6gm7j": {
+  "id": "MJ67MJ6GM7J",
+  "thread": "https://www.fossic.org/thread-22350-1-1.html",
+  "forum": 71,
+  "title": "[MOD发布] 特殊解锁",
+  "edited": "2026-12-19 00:00",
+  "version": "1.0.0",
+  "source": "api",
+  "origin": "original",
+  "aid": 119150,
+  "download": "https://www.fossic.org/forum.php?mod=misc&action=moddownload&aid=119150"
  },
  "moci_officerpack": {
   "id": "moci_officerpack",
@@ -7510,6 +7522,18 @@
   "origin": "original",
   "aid": 118833,
   "download": "https://www.fossic.org/forum.php?mod=misc&action=moddownload&aid=118833"
+ },
+ "starsector_combat_turbo": {
+  "id": "starsector_combat_turbo",
+  "thread": "https://www.fossic.org/thread-22374-1-1.html",
+  "forum": 71,
+  "title": "[0.98.5a/0.98a] 多核无损性能优化 v0.9.3 - 战斗与大地图双优化，6核原版AI并行",
+  "edited": "2026-12-19 00:00",
+  "version": "0.9.3",
+  "source": "api",
+  "origin": "original",
+  "aid": 119127,
+  "download": "https://www.fossic.org/forum.php?mod=misc&action=moddownload&aid=119127"
  },
  "starsector_extra_hullmod": {
   "id": "starsector_extra_hullmod",
