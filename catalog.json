@@ -1347,9 +1347,9 @@
   "id": "bullship shitpack",
   "thread": "https://www.fossic.org/thread-12066-1-1.html",
   "forum": 71,
-  "title": "[0.98]洗衣机の胡诌舰船 0.6.8",
-  "edited": "2026-12-02 00:00",
-  "version": "0.6.8",
+  "title": "[0.98]洗衣机の胡诌舰船 0.7.0",
+  "edited": "2026-12-20 00:00",
+  "version": "0.7.0",
   "source": "api",
   "origin": "original",
   "aid": 50879,
@@ -1595,6 +1595,18 @@
   "aid": null,
   "download": null
  },
+ "codex_cheat_panel": {
+  "id": "codex_cheat_panel",
+  "thread": "https://www.fossic.org/thread-22398-1-1.html",
+  "forum": 71,
+  "title": "星域百科控制台 (Codex Cheat Panel)",
+  "edited": "2026-12-22 00:00",
+  "version": "1.10",
+  "source": "api",
+  "origin": "original",
+  "aid": 119499,
+  "download": null
+ },
  "code：“bluesuperhound”remnantexpand": {
   "id": "code：“bluesuperhound”remnantexpand",
   "thread": "https://www.fossic.org/thread-11719-1-1.html",
@@ -1757,7 +1769,7 @@
   "forum": 46,
   "title": "CRS : Crossstar的鬼点子船包 与 阿努比斯扩展",
   "edited": "2026-12-14 00:00",
-  "version": "0.2.2",
+  "version": "0.2.3",
   "source": "api",
   "origin": "original",
   "aid": 116525,
@@ -1793,7 +1805,7 @@
   "forum": 71,
   "title": "[C/098][势力MOD]晶石矿业-CS MIC",
   "edited": "2026-08-27 00:00",
-  "version": "0.9.0.8",
+  "version": "0.9.0.10",
   "source": "api",
   "origin": "original",
   "aid": 84667,
@@ -2440,7 +2452,7 @@
   "thread": "https://www.fossic.org/thread-21807-1-1.html",
   "forum": 46,
   "title": "[0.98/0.97]EVE总览与指挥(用于战斗和大地图)",
-  "edited": "2026-12-13 00:00",
+  "edited": "2026-12-19 00:00",
   "version": "1.2.3",
   "source": "api",
   "origin": "original",
@@ -2692,11 +2704,11 @@
   "thread": "https://www.fossic.org/thread-20870-1-1.html",
   "forum": 71,
   "title": "【0.98】一键复制粘贴舰船插件（包含内置插件）",
-  "edited": "2026-08-27 00:00",
-  "version": "1.0.0",
+  "edited": "2026-12-20 00:00",
+  "version": "1.1.0",
   "source": "api",
   "origin": "original",
-  "aid": null,
+  "aid": 85724,
   "download": null
  },
  "fleetarena": {
@@ -2812,8 +2824,8 @@
   "thread": "https://www.fossic.org/thread-20142-1-1.html",
   "forum": 46,
   "title": "[0.98]狐狐船包！(移动殖民地！)",
-  "edited": "2026-12-15 00:00",
-  "version": "1.5.832",
+  "edited": "2026-12-23 00:00",
+  "version": "1.5.84",
   "source": "api",
   "origin": "original",
   "aid": 80642,
@@ -2890,6 +2902,18 @@
   "origin": "original",
   "aid": 44740,
   "download": null
+ },
+ "galaxy_kernel": {
+  "id": "galaxy_kernel",
+  "thread": "https://www.fossic.org/thread-22378-1-1.html",
+  "forum": 71,
+  "title": "【0.98】星核引擎：Starsector 一键式优化 远行星号启动器！",
+  "edited": "2026-12-23 00:00",
+  "version": "0.70.0",
+  "source": "api",
+  "origin": "original",
+  "aid": 119200,
+  "download": "https://www.fossic.org/forum.php?mod=misc&action=moddownload&aid=119200"
  },
  "galaxy_telemetry": {
   "id": "galaxy_telemetry",
@@ -3520,12 +3544,12 @@
   "thread": "https://www.fossic.org/thread-22359-1-1.html",
   "forum": 71,
   "title": "【0.98a-RC8】帝国总理 Imperial Chancellor：战略层自动化框架（长期更新）",
-  "edited": "2026-12-19 00:00",
-  "version": "5.5.0-rc5",
+  "edited": "2026-12-23 00:00",
+  "version": "5.7.5-RC7",
   "source": "api",
   "origin": "original",
-  "aid": 119133,
-  "download": "https://www.fossic.org/forum.php?mod=misc&action=moddownload&aid=119133"
+  "aid": 119620,
+  "download": "https://www.fossic.org/forum.php?mod=misc&action=moddownload&aid=119620"
  },
  "imperium": {
   "id": "Imperium",
@@ -3602,7 +3626,7 @@
  "internal_colony_trade_compensation": {
   "id": "internal_colony_trade_compensation",
   "thread": "https://www.fossic.org/thread-20497-1-1.html",
-  "forum": 71,
+  "forum": 46,
   "title": "殖民地内部贸易补偿(在每月结算时，把玩家殖民地之间内部消化商品所对应的收入补进账",
   "edited": "2026-12-16 00:00",
   "version": "1.1.1",
@@ -3711,13 +3735,13 @@
   "id": "jc_sf",
   "thread": "https://www.fossic.org/thread-12239-1-1.html",
   "forum": 46,
-  "title": "[0.97-0.98][C](势力)幽灵部队",
-  "edited": "2025-10-01 00:00",
-  "version": "1.1.3",
+  "title": "[0.97-0.98.5][C](势力)幽灵部队",
+  "edited": "2026-12-19 00:00",
+  "version": "1.2.0",
   "source": "api",
   "origin": "original",
-  "aid": 65539,
-  "download": "https://www.fossic.org/forum.php?mod=misc&action=moddownload&aid=65539"
+  "aid": 119202,
+  "download": "https://www.fossic.org/forum.php?mod=misc&action=moddownload&aid=119202"
  },
  "jkf": {
   "id": "JKF",
@@ -4155,8 +4179,8 @@
   "id": "LLI",
   "thread": "https://www.fossic.org/thread-5357-1-1.html",
   "forum": 46,
-  "title": "[C][0.96-0.98] 楼兰军工综合体- 3.1.1 - 模块与航空",
-  "edited": "2026-10-28 00:00",
+  "title": "[C][0.96-0.98] 楼兰军工综合体- 3.1.2 - 紫色相位雷霆大葱鸡让你情不自禁的High起来",
+  "edited": "2026-12-19 00:00",
   "version": "3.1.0",
   "source": "api",
   "origin": "original",
@@ -4367,6 +4391,30 @@
   "aid": null,
   "download": null
  },
+ "machina_anima": {
+  "id": "machina_anima",
+  "thread": "https://www.fossic.org/thread-22403-1-1.html",
+  "forum": 71,
+  "title": "额外开局：机魂号",
+  "edited": "2026-12-22 00:00",
+  "version": "0.5.16",
+  "source": "api",
+  "origin": "original",
+  "aid": 119538,
+  "download": "https://www.fossic.org/forum.php?mod=misc&action=moddownload&aid=119538"
+ },
+ "macross_elysion": {
+  "id": "macross_elysion",
+  "thread": "https://www.fossic.org/thread-22382-1-1.html",
+  "forum": 71,
+  "title": "[0.98a]超时空要塞Δ：Macross Elysion以及若干VF-31战机",
+  "edited": "2026-12-21 00:00",
+  "version": "1.1.0",
+  "source": "api",
+  "origin": "original",
+  "aid": 119273,
+  "download": "https://www.fossic.org/forum.php?mod=misc&action=moddownload&aid=119273"
+ },
  "mag_protect": {
   "id": "mag_protect",
   "thread": "https://www.fossic.org/thread-6711-1-1.html",
@@ -4407,9 +4455,9 @@
   "id": "maid_administration",
   "thread": "https://www.fossic.org/thread-21646-1-1.html",
   "forum": 71,
-  "title": "【AI制作】【0.98a-RC8】女仆星号 1.2.2更新【领地经营】",
-  "edited": "2026-11-26 00:00",
-  "version": "1.2.2",
+  "title": "【AI制作】【0.98a-RC8】女仆星号 1.2.6更新",
+  "edited": "2026-12-19 00:00",
+  "version": "1.2.6",
   "source": "api",
   "origin": "original",
   "aid": 114636,
@@ -4474,6 +4522,18 @@
   "origin": "repost",
   "aid": null,
   "download": null
+ },
+ "mc-ss-mod": {
+  "id": "mc-ss-mod",
+  "thread": "https://www.fossic.org/thread-22407-1-1.html",
+  "forum": 71,
+  "title": "超时空要塞x远行星号Macross in Starsector Fans Mod",
+  "edited": "2026-12-23 00:00",
+  "version": "2026.12.23a",
+  "source": "api",
+  "origin": "original",
+  "aid": 119584,
+  "download": "https://www.fossic.org/forum.php?mod=misc&action=moddownload&aid=119584"
  },
  "meatball-wondrous_weapons": {
   "id": "Meatball-Wondrous_Weapons",
@@ -4595,6 +4655,18 @@
   "aid": 115187,
   "download": "https://www.fossic.org/forum.php?mod=misc&action=moddownload&aid=115187"
  },
+ "minecraft_national_railway": {
+  "id": "minecraft_national_railway",
+  "thread": "https://www.fossic.org/thread-22377-1-1.html",
+  "forum": 71,
+  "title": "MNR1.0.3",
+  "edited": "2026-12-20 00:00",
+  "version": "1.0.3",
+  "source": "api",
+  "origin": "original",
+  "aid": 119288,
+  "download": null
+ },
  "minecraftbutss": {
   "id": "MinecraftbutSS",
   "thread": "https://www.fossic.org/thread-19590-1-1.html",
@@ -4714,6 +4786,30 @@
   "origin": "original",
   "aid": 119150,
   "download": "https://www.fossic.org/forum.php?mod=misc&action=moddownload&aid=119150"
+ },
+ "moci_filmshield": {
+  "id": "moci_filmshield",
+  "thread": "https://www.fossic.org/thread-22387-1-1.html",
+  "forum": 71,
+  "title": "[0.98][前置] Moci的贴膜盾前置 / Moci-FilmShield v1.0.0",
+  "edited": "2026-12-20 00:00",
+  "version": "1.0.0",
+  "source": "api",
+  "origin": "original",
+  "aid": 119311,
+  "download": null
+ },
+ "moci_mechlib": {
+  "id": "moci_mechlib",
+  "thread": "https://www.fossic.org/thread-22386-1-1.html",
+  "forum": 71,
+  "title": "[0.98][前置/功能] MechLib v1.1.0",
+  "edited": "2026-12-20 00:00",
+  "version": "1.1.0",
+  "source": "api",
+  "origin": "original",
+  "aid": 119310,
+  "download": null
  },
  "moci_officerpack": {
   "id": "moci_officerpack",
@@ -5020,8 +5116,8 @@
   "thread": "https://www.fossic.org/thread-10859-1-1.html",
   "forum": 46,
   "title": "[0.98][C][势力]邻家邮政",
-  "edited": "2026-12-06 00:00",
-  "version": "0.11.8",
+  "edited": "2026-12-22 00:00",
+  "version": "0.11.9",
   "source": "api",
   "origin": "original",
   "aid": 117489,
@@ -5314,6 +5410,18 @@
   "origin": "original",
   "aid": 74737,
   "download": "https://www.fossic.org/forum.php?mod=misc&action=moddownload&aid=74737"
+ },
+ "officerequip": {
+  "id": "officerEquip",
+  "thread": "https://www.fossic.org/thread-22388-1-1.html",
+  "forum": 71,
+  "title": "[0.98]军官装备（英仙座衣橱）",
+  "edited": "2026-12-23 00:00",
+  "version": "0.3-(2026-12-23)",
+  "source": "api",
+  "origin": "original",
+  "aid": 119312,
+  "download": null
  },
  "officerextension": {
   "id": "officerExtension",
@@ -6167,6 +6275,18 @@
   "aid": null,
   "download": null
  },
+ "qyd_colony_dispatch": {
+  "id": "qyd_colony_dispatch",
+  "thread": "https://www.fossic.org/thread-22383-1-1.html",
+  "forum": 71,
+  "title": "【0.98a】殖民地舰队派遣 1.5.1｜护卫、悬赏、自动探索与殖民地运输",
+  "edited": "2026-12-20 00:00",
+  "version": "1.5.1",
+  "source": "api",
+  "origin": "original",
+  "aid": 119281,
+  "download": "https://www.fossic.org/forum.php?mod=misc&action=moddownload&aid=119281"
+ },
  "r": {
   "id": "R",
   "thread": "https://www.fossic.org/thread-11750-1-1.html",
@@ -6251,6 +6371,18 @@
   "aid": null,
   "download": null
  },
+ "re_retribution": {
+  "id": "re_retribution",
+  "thread": "https://www.fossic.org/thread-22381-1-1.html",
+  "forum": 71,
+  "title": "[0.98] 更多惩戒 | 惩戒船包 |惩戒拓展 正式版",
+  "edited": "2026-12-21 00:00",
+  "version": "1.0.8",
+  "source": "api",
+  "origin": "original",
+  "aid": 119209,
+  "download": "https://www.fossic.org/forum.php?mod=misc&action=moddownload&aid=119209"
+ },
  "real_neiku_wrestling": {
   "id": "Real_NEIKU_wrestling",
   "thread": "https://www.fossic.org/thread-19260-1-1.html",
@@ -6286,6 +6418,18 @@
   "origin": "original",
   "aid": null,
   "download": null
+ },
+ "realistic_flavor_combat": {
+  "id": "realistic_flavor_combat",
+  "thread": "https://www.fossic.org/thread-22389-1-1.html",
+  "forum": 71,
+  "title": "[0.98]现实风味战斗 1.2.1",
+  "edited": "2026-12-20 00:00",
+  "version": "1.2.1",
+  "source": "api",
+  "origin": "original",
+  "aid": 119465,
+  "download": "https://www.fossic.org/forum.php?mod=misc&action=moddownload&aid=119465"
  },
  "realisticcombat": {
   "id": "RealisticCombat",
@@ -6538,6 +6682,18 @@
   "origin": "repost",
   "aid": null,
   "download": null
+ },
+ "sanctity": {
+  "id": "sanctity",
+  "thread": "https://www.fossic.org/thread-22400-1-1.html",
+  "forum": 71,
+  "title": "【0.98a】圣天使 Sanctity：娱乐向玩家专用舰/中二语音/特化自动战斗AI",
+  "edited": "2026-12-22 00:00",
+  "version": "1.1",
+  "source": "api",
+  "origin": "original",
+  "aid": 119516,
+  "download": "https://www.fossic.org/forum.php?mod=misc&action=moddownload&aid=119516"
  },
  "sanguinary_autonomist_defectors": {
   "id": "sanguinary_autonomist_defectors",
@@ -7322,10 +7478,10 @@
  "ssoptimizer": {
   "id": "ssoptimizer",
   "thread": "https://www.fossic.org/thread-22112-1-1.html",
-  "forum": 71,
-  "title": "[0.98a-RC8][优化] SSOptimizer - 探索极限优化 / Beta 测试",
-  "edited": "2026-12-16 00:00",
-  "version": "0.2.3",
+  "forum": 46,
+  "title": "[0.98a/0.98.5a][优化] SSOptimizer - 集大成为一体/多线程加载生涯战斗超级提速",
+  "edited": "2026-12-22 00:00",
+  "version": "0.3.5",
   "source": "api",
   "origin": "original",
   "aid": null,
@@ -7419,12 +7575,12 @@
   "id": "starfg",
   "thread": "https://www.fossic.org/thread-22345-1-1.html",
   "forum": 71,
-  "title": "[0.98a / 0.985a][优化] StarFG 1.2.0｜高刷新率与战斗帧生成",
-  "edited": "2026-12-19 00:00",
-  "version": "1.2.0",
+  "title": "[0.98a / 0.985a][优化] StarFG 1.2.4｜高刷新率与战斗帧生成",
+  "edited": "2026-12-22 00:00",
+  "version": "1.2.4",
   "source": "api",
   "origin": "original",
-  "aid": 119104,
+  "aid": 119509,
   "download": null
  },
  "stargod233bgm": {
@@ -7501,15 +7657,15 @@
  },
  "starsector3d": {
   "id": "starsector3d",
-  "thread": "https://www.fossic.org/thread-22125-1-1.html",
-  "forum": 78,
-  "title": "（搬运）3d版远行星号（0.985）",
-  "edited": "2026-11-19 00:00",
+  "thread": "https://www.fossic.org/thread-22379-1-1.html",
+  "forum": 60,
+  "title": "（汉化）3d版远行星号，支持098",
+  "edited": "2026-12-19 00:00",
   "version": "0.3.8.2",
   "source": "api",
   "origin": "repost",
-  "aid": null,
-  "download": null
+  "aid": 119187,
+  "download": "https://www.fossic.org/forum.php?mod=misc&action=moddownload&aid=119187"
  },
  "starsector3d_renderonly": {
   "id": "starsector3d_renderonly",
@@ -7527,13 +7683,13 @@
   "id": "starsector_combat_turbo",
   "thread": "https://www.fossic.org/thread-22374-1-1.html",
   "forum": 71,
-  "title": "[0.98.5a/0.98a] 多核无损性能优化 v0.9.3 - 战斗与大地图双优化，6核原版AI并行",
-  "edited": "2026-12-19 00:00",
-  "version": "0.9.3",
+  "title": "[0.98.5a/0.98a] 多核无损性能优化 v0.9.5 - 战斗与大地图双优化，6核原版AI并行",
+  "edited": "2026-12-20 00:00",
+  "version": "0.9.5",
   "source": "api",
   "origin": "original",
-  "aid": 119127,
-  "download": "https://www.fossic.org/forum.php?mod=misc&action=moddownload&aid=119127"
+  "aid": 119341,
+  "download": "https://www.fossic.org/forum.php?mod=misc&action=moddownload&aid=119341"
  },
  "starsector_extra_hullmod": {
   "id": "starsector_extra_hullmod",
@@ -8158,6 +8314,18 @@
   "origin": "original",
   "aid": null,
   "download": null
+ },
+ "testmod": {
+  "id": "Testmod",
+  "thread": "https://www.fossic.org/thread-22396-1-1.html",
+  "forum": 71,
+  "title": "特斯特星际开拓公司",
+  "edited": "2026-12-21 00:00",
+  "version": "0.0.2",
+  "source": "api",
+  "origin": "original",
+  "aid": 119422,
+  "download": "https://www.fossic.org/forum.php?mod=misc&action=moddownload&aid=119422"
  },
  "tewg": {
   "id": "TEWG",
@@ -9059,6 +9227,18 @@
   "aid": 109190,
   "download": "https://www.fossic.org/forum.php?mod=misc&action=moddownload&aid=109190"
  },
+ "wae-cr": {
+  "id": "WAE-CR",
+  "thread": "https://www.fossic.org/thread-22384-1-1.html",
+  "forum": 71,
+  "title": "[0.98][C]虫洞锚定拓展：移动你的殖民地！以及更多的稳定点！",
+  "edited": "2026-12-20 00:00",
+  "version": "1.0.0",
+  "source": "api",
+  "origin": "original",
+  "aid": 119304,
+  "download": "https://www.fossic.org/forum.php?mod=misc&action=moddownload&aid=119304"
+ },
  "war_truce_negotiation": {
   "id": "war_truce_negotiation",
   "thread": "https://www.fossic.org/thread-21738-1-1.html",
@@ -9196,7 +9376,7 @@
   "thread": "https://www.fossic.org/thread-22171-1-1.html",
   "forum": 60,
   "title": "[0.98][0.985]浩瀚银河豪华版 Wide Horizons",
-  "edited": "2026-12-04 00:00",
+  "edited": "2026-12-21 00:00",
   "version": "1.5.1d",
   "source": "api",
   "origin": "repost",
@@ -9255,9 +9435,9 @@
   "id": "witch_citadel_lotp",
   "thread": "https://www.fossic.org/thread-22119-1-1.html",
   "forum": 46,
-  "title": "【0.98】女巫秘城·旧日的遗产 [WthC·LotP] 1.0.1fix3",
-  "edited": "2026-12-09 00:00",
-  "version": "1.0.1",
+  "title": "【0.98】女巫秘城·旧日的遗产 [WthC·LotP] 1.0.2",
+  "edited": "2026-12-21 00:00",
+  "version": "1.0.2",
   "source": "api",
   "origin": "original",
   "aid": 116468,
@@ -9507,9 +9687,9 @@
   "id": "yxz",
   "thread": "https://www.fossic.org/thread-12828-1-1.html",
   "forum": 46,
-  "title": "远行之路3.650赏金扩展包",
-  "edited": "2026-12-07 00:00",
-  "version": "3.650",
+  "title": "远行之路3.700赏金扩展包",
+  "edited": "2026-12-22 00:00",
+  "version": "3.700",
   "source": "api",
   "origin": "original",
   "aid": 65370,

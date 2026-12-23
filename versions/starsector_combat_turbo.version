@@ -4,10 +4,10 @@
   "modVersion": {
     "major": "0",
     "minor": "9",
-    "patch": "3"
+    "patch": "5"
   },
-  "directDownloadURL": "https://www.fossic.org/forum.php?mod=misc&action=moddownload&aid=119127",
+  "directDownloadURL": "https://www.fossic.org/forum.php?mod=misc&action=moddownload&aid=119341",
   "fossicThread": "https://www.fossic.org/thread-22374-1-1.html",
-  "fossicTitle": "[0.98.5a/0.98a] 多核无损性能优化 v0.9.3 - 战斗与大地图双优化，6核原版AI并行",
+  "fossicTitle": "[0.98.5a/0.98a] 多核无损性能优化 v0.9.5 - 战斗与大地图双优化，6核原版AI并行",
   "fossicOrigin": "original"
 }

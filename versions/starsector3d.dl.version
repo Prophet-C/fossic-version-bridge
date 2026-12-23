@@ -1,0 +1,13 @@
+{
+  "masterVersionFile": "https://raw.githubusercontent.com/Prophet-C/fossic-version-bridge/main/versions/starsector3d.dl.version",
+  "modName": "starsector3d",
+  "modVersion": {
+    "major": "0",
+    "minor": "3",
+    "patch": "8.2"
+  },
+  "directDownloadURL": "https://www.fossic.org/forum.php?mod=misc&action=moddownload&aid=119187",
+  "fossicThread": "https://www.fossic.org/thread-22379-1-1.html",
+  "fossicTitle": "（汉化）3d版远行星号，支持098",
+  "fossicOrigin": "repost"
+}

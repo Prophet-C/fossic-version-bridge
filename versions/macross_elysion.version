@@ -1,0 +1,13 @@
+{
+  "masterVersionFile": "https://raw.githubusercontent.com/Prophet-C/fossic-version-bridge/main/versions/macross_elysion.version",
+  "modName": "macross_elysion",
+  "modVersion": {
+    "major": "1",
+    "minor": "1",
+    "patch": "0"
+  },
+  "directDownloadURL": "https://www.fossic.org/forum.php?mod=misc&action=moddownload&aid=119273",
+  "fossicThread": "https://www.fossic.org/thread-22382-1-1.html",
+  "fossicTitle": "[0.98a]超时空要塞Δ：Macross Elysion以及若干VF-31战机",
+  "fossicOrigin": "original"
+}

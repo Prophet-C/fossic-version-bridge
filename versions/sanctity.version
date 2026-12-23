@@ -1,0 +1,12 @@
+{
+  "masterVersionFile": "https://raw.githubusercontent.com/Prophet-C/fossic-version-bridge/main/versions/sanctity.version",
+  "modName": "sanctity",
+  "modVersion": {
+    "major": "1",
+    "minor": "1"
+  },
+  "directDownloadURL": "https://www.fossic.org/forum.php?mod=misc&action=moddownload&aid=119516",
+  "fossicThread": "https://www.fossic.org/thread-22400-1-1.html",
+  "fossicTitle": "【0.98a】圣天使 Sanctity：娱乐向玩家专用舰/中二语音/特化自动战斗AI",
+  "fossicOrigin": "original"
+}

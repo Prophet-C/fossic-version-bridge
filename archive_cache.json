@@ -5190,5 +5190,59 @@
 },
 "119150": {
 "error": "File is not a zip file"
+},
+"119187": {
+"mods": [
+{
+"id": "starsector3d",
+"name": "Starsector 3D",
+"version": "0.3.8.2"
+}
+]
+},
+"119200": {
+"error": "File is not a zip file"
+},
+"119202": {
+"mods": [
+{
+"id": "jc_sf",
+"name": "幽灵部队",
+"version": "1.2.0"
+}
+]
+},
+"119209": {
+"error": "File is not a zip file"
+},
+"119273": {
+"error": "File is not a zip file"
+},
+"119281": {
+"error": "File is not a zip file"
+},
+"119304": {
+"error": "File is not a zip file"
+},
+"119341": {
+"error": "File is not a zip file"
+},
+"119422": {
+"error": "File is not a zip file"
+},
+"119465": {
+"error": "File is not a zip file"
+},
+"119516": {
+"error": "File is not a zip file"
+},
+"119538": {
+"error": "File is not a zip file"
+},
+"119584": {
+"error": "File is not a zip file"
+},
+"119620": {
+"error": "File is not a zip file"
 }
 }

@@ -1,0 +1,13 @@
+{
+  "masterVersionFile": "https://raw.githubusercontent.com/Prophet-C/fossic-version-bridge/main/versions/mc-ss-mod.version",
+  "modName": "mc-ss-mod",
+  "modVersion": {
+    "major": "2026",
+    "minor": "12",
+    "patch": "23a"
+  },
+  "directDownloadURL": "https://www.fossic.org/forum.php?mod=misc&action=moddownload&aid=119584",
+  "fossicThread": "https://www.fossic.org/thread-22407-1-1.html",
+  "fossicTitle": "超时空要塞x远行星号Macross in Starsector Fans Mod",
+  "fossicOrigin": "original"
+}

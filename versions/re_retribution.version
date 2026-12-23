@@ -1,0 +1,13 @@
+{
+  "masterVersionFile": "https://raw.githubusercontent.com/Prophet-C/fossic-version-bridge/main/versions/re_retribution.version",
+  "modName": "re_retribution",
+  "modVersion": {
+    "major": "1",
+    "minor": "0",
+    "patch": "8"
+  },
+  "directDownloadURL": "https://www.fossic.org/forum.php?mod=misc&action=moddownload&aid=119209",
+  "fossicThread": "https://www.fossic.org/thread-22381-1-1.html",
+  "fossicTitle": "[0.98] 更多惩戒 | 惩戒船包 |惩戒拓展 正式版",
+  "fossicOrigin": "original"
+}

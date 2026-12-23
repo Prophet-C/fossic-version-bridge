@@ -1,0 +1,11 @@
+{
+  "masterVersionFile": "https://raw.githubusercontent.com/Prophet-C/fossic-version-bridge/main/versions/codex_cheat_panel.version",
+  "modName": "codex_cheat_panel",
+  "modVersion": {
+    "major": "1",
+    "minor": "10"
+  },
+  "fossicThread": "https://www.fossic.org/thread-22398-1-1.html",
+  "fossicTitle": "星域百科控制台 (Codex Cheat Panel)",
+  "fossicOrigin": "original"
+}

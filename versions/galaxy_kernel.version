@@ -1,0 +1,13 @@
+{
+  "masterVersionFile": "https://raw.githubusercontent.com/Prophet-C/fossic-version-bridge/main/versions/galaxy_kernel.version",
+  "modName": "galaxy_kernel",
+  "modVersion": {
+    "major": "0",
+    "minor": "70",
+    "patch": "0"
+  },
+  "directDownloadURL": "https://www.fossic.org/forum.php?mod=misc&action=moddownload&aid=119200",
+  "fossicThread": "https://www.fossic.org/thread-22378-1-1.html",
+  "fossicTitle": "【0.98】星核引擎：Starsector 一键式优化 远行星号启动器！",
+  "fossicOrigin": "original"
+}

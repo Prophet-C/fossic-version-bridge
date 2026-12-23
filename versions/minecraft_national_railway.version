@@ -1,0 +1,12 @@
+{
+  "masterVersionFile": "https://raw.githubusercontent.com/Prophet-C/fossic-version-bridge/main/versions/minecraft_national_railway.version",
+  "modName": "minecraft_national_railway",
+  "modVersion": {
+    "major": "1",
+    "minor": "0",
+    "patch": "3"
+  },
+  "fossicThread": "https://www.fossic.org/thread-22377-1-1.html",
+  "fossicTitle": "MNR1.0.3",
+  "fossicOrigin": "original"
+}

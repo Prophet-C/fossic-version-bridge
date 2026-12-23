@@ -1,0 +1,13 @@
+{
+  "masterVersionFile": "https://raw.githubusercontent.com/Prophet-C/fossic-version-bridge/main/versions/machina_anima.version",
+  "modName": "machina_anima",
+  "modVersion": {
+    "major": "0",
+    "minor": "5",
+    "patch": "16"
+  },
+  "directDownloadURL": "https://www.fossic.org/forum.php?mod=misc&action=moddownload&aid=119538",
+  "fossicThread": "https://www.fossic.org/thread-22403-1-1.html",
+  "fossicTitle": "额外开局：机魂号",
+  "fossicOrigin": "original"
+}

@@ -1,0 +1,13 @@
+{
+  "masterVersionFile": "https://raw.githubusercontent.com/Prophet-C/fossic-version-bridge/main/versions/qyd_colony_dispatch.version",
+  "modName": "qyd_colony_dispatch",
+  "modVersion": {
+    "major": "1",
+    "minor": "5",
+    "patch": "1"
+  },
+  "directDownloadURL": "https://www.fossic.org/forum.php?mod=misc&action=moddownload&aid=119281",
+  "fossicThread": "https://www.fossic.org/thread-22383-1-1.html",
+  "fossicTitle": "【0.98a】殖民地舰队派遣 1.5.1｜护卫、悬赏、自动探索与殖民地运输",
+  "fossicOrigin": "original"
+}

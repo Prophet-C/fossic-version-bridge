@@ -3,11 +3,11 @@
   "modName": "jc_sf",
   "modVersion": {
     "major": "1",
-    "minor": "1",
-    "patch": "3"
+    "minor": "2",
+    "patch": "0"
   },
-  "directDownloadURL": "https://www.fossic.org/forum.php?mod=misc&action=moddownload&aid=65539",
+  "directDownloadURL": "https://www.fossic.org/forum.php?mod=misc&action=moddownload&aid=119202",
   "fossicThread": "https://www.fossic.org/thread-12239-1-1.html",
-  "fossicTitle": "[0.97-0.98][C](势力)幽灵部队",
+  "fossicTitle": "[0.97-0.98.5][C](势力)幽灵部队",
   "fossicOrigin": "original"
 }

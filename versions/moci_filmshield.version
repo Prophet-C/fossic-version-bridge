@@ -1,0 +1,12 @@
+{
+  "masterVersionFile": "https://raw.githubusercontent.com/Prophet-C/fossic-version-bridge/main/versions/moci_filmshield.version",
+  "modName": "moci_filmshield",
+  "modVersion": {
+    "major": "1",
+    "minor": "0",
+    "patch": "0"
+  },
+  "fossicThread": "https://www.fossic.org/thread-22387-1-1.html",
+  "fossicTitle": "[0.98][前置] Moci的贴膜盾前置 / Moci-FilmShield v1.0.0",
+  "fossicOrigin": "original"
+}
