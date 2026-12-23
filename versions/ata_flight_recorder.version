@@ -1,0 +1,13 @@
+{
+  "masterVersionFile": "https://raw.githubusercontent.com/Prophet-C/fossic-version-bridge/main/versions/ata_flight_recorder.version",
+  "modName": "ata_flight_recorder",
+  "modVersion": {
+    "major": "0",
+    "minor": "2",
+    "patch": "0"
+  },
+  "directDownloadURL": "https://www.fossic.org/forum.php?mod=misc&action=moddownload&aid=119630",
+  "fossicThread": "https://www.fossic.org/thread-22413-1-1.html",
+  "fossicTitle": "作战对局记录器&amp;回放器",
+  "fossicOrigin": "original"
+}
