@@ -1,0 +1,12 @@
+{
+  "masterVersionFile": "https://raw.githubusercontent.com/Prophet-C/fossic-version-bridge/main/versions/bettercolonies.version",
+  "modName": "BetterColonies",
+  "modVersion": {
+    "major": "0",
+    "minor": "21",
+    "patch": "9"
+  },
+  "fossicThread": "https://www.fossic.org/thread-22419-1-1.html",
+  "fossicTitle": "[0.98a-RC8] BetterColonies - 更好的殖民地 v0.21.8",
+  "fossicOrigin": "original"
+}
