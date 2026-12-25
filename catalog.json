@@ -1096,12 +1096,12 @@
   "thread": "https://www.fossic.org/thread-22419-1-1.html",
   "forum": 71,
   "title": "[0.98] 更好的殖民地",
-  "edited": "2026-12-24 00:00",
-  "version": "0.21.25",
+  "edited": "2026-12-26 00:00",
+  "version": "0.22.2",
   "source": "api",
   "origin": "original",
-  "aid": 119822,
-  "download": "https://www.fossic.org/forum.php?mod=misc&action=moddownload&aid=119822"
+  "aid": 119887,
+  "download": "https://www.fossic.org/forum.php?mod=misc&action=moddownload&aid=119887"
  },
  "bettershipnamedisplay": {
   "id": "BetterShipNameDisplay",
@@ -5699,6 +5699,18 @@
   "aid": 77377,
   "download": null
  },
+ "p": {
+  "id": "p",
+  "thread": "https://www.fossic.org/thread-21898-1-1.html",
+  "forum": 71,
+  "title": "[前置]",
+  "edited": "2026-11-01 00:00",
+  "version": "1.0.0",
+  "source": "api",
+  "origin": "original",
+  "aid": null,
+  "download": null
+ },
  "p9": {
   "id": "p9",
   "thread": "https://www.fossic.org/thread-8698-1-1.html",
@@ -6683,6 +6695,18 @@
   "aid": 111299,
   "download": "https://www.fossic.org/forum.php?mod=misc&action=moddownload&aid=111299"
  },
+ "s": {
+  "id": "s",
+  "thread": "https://www.fossic.org/thread-21836-1-1.html",
+  "forum": 71,
+  "title": "[0.98-RC8]",
+  "edited": "2026-10-26 00:00",
+  "version": "0.1.0",
+  "source": "api",
+  "origin": "original",
+  "aid": null,
+  "download": null
+ },
  "safetyoverrides_more": {
   "id": "SafetyOverrides_MORE",
   "thread": "https://www.fossic.org/thread-16203-1-1.html",
@@ -6772,8 +6796,8 @@
   "thread": "https://www.fossic.org/thread-22177-1-1.html",
   "forum": 71,
   "title": "【0.98a】【内容mod】StarCraft Fleet - 星际争霸舰队",
-  "edited": "2026-12-13 00:00",
-  "version": "1.0.6",
+  "edited": "2026-12-25 00:00",
+  "version": "1.0.8",
   "source": "api",
   "origin": "original",
   "aid": null,
@@ -7529,7 +7553,7 @@
   "forum": 46,
   "title": "[0.98a/0.98.5a][优化] SSOptimizer - 加载/生涯/战斗/多线程 性能全面大提升",
   "edited": "2026-12-25 00:00",
-  "version": "0.5.0",
+  "version": "0.5.1",
   "source": "api",
   "origin": "original",
   "aid": null,
@@ -7643,6 +7667,18 @@
   "aid": null,
   "download": null
  },
+ "starguide": {
+  "id": "starguide",
+  "thread": "https://www.fossic.org/thread-22433-1-1.html",
+  "forum": 71,
+  "title": "[0.98] 采矿指标",
+  "edited": "2026-12-25 00:00",
+  "version": "0.5.0",
+  "source": "api",
+  "origin": "original",
+  "aid": 119874,
+  "download": "https://www.fossic.org/forum.php?mod=misc&action=moddownload&aid=119874"
+ },
  "starlight1130": {
   "id": "Starlight1130",
   "thread": "https://www.fossic.org/thread-17043-1-1.html",
@@ -7731,13 +7767,13 @@
   "id": "starsector_combat_turbo",
   "thread": "https://www.fossic.org/thread-22374-1-1.html",
   "forum": 71,
-  "title": "[0.98.5a/0.98a] 多核无损性能优化 v0.9.5 - 战斗与大地图双优化，6核原版AI并行",
-  "edited": "2026-12-20 00:00",
-  "version": "0.9.5",
+  "title": "[0.98.5a/0.98a] 多核无损性能优化 v1.0.0 - 战斗与大地图双优化，6核原版AI并行",
+  "edited": "2026-12-25 00:00",
+  "version": "1.0.0",
   "source": "api",
   "origin": "original",
-  "aid": 119341,
-  "download": "https://www.fossic.org/forum.php?mod=misc&action=moddownload&aid=119341"
+  "aid": 119862,
+  "download": "https://www.fossic.org/forum.php?mod=misc&action=moddownload&aid=119862"
  },
  "starsector_extra_hullmod": {
   "id": "starsector_extra_hullmod",
@@ -9424,7 +9460,7 @@
   "thread": "https://www.fossic.org/thread-22171-1-1.html",
   "forum": 60,
   "title": "[0.98][0.985]浩瀚银河豪华版 Wide Horizons",
-  "edited": "2026-12-24 00:00",
+  "edited": "2026-12-25 00:00",
   "version": "1.5.1d",
   "source": "api",
   "origin": "repost",
