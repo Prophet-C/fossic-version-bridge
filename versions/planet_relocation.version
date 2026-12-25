@@ -1,0 +1,11 @@
+{
+  "masterVersionFile": "https://raw.githubusercontent.com/Prophet-C/fossic-version-bridge/main/versions/planet_relocation.version",
+  "modName": "planet_relocation",
+  "modVersion": {
+    "major": "1",
+    "minor": "0"
+  },
+  "fossicThread": "https://www.fossic.org/thread-22429-1-1.html",
+  "fossicTitle": "星球迁移",
+  "fossicOrigin": "original"
+}

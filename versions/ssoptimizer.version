@@ -3,8 +3,8 @@
   "modName": "ssoptimizer",
   "modVersion": {
     "major": "0",
-    "minor": "4",
-    "patch": "1"
+    "minor": "5",
+    "patch": "0"
   },
   "fossicThread": "https://www.fossic.org/thread-22112-1-1.html",
   "fossicTitle": "[0.98a/0.98.5a][优化] SSOptimizer - 加载/生涯/战斗/多线程 性能全面大提升",
