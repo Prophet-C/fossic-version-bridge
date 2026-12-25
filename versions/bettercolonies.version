@@ -4,9 +4,10 @@
   "modVersion": {
     "major": "0",
     "minor": "21",
-    "patch": "9"
+    "patch": "20"
   },
+  "directDownloadURL": "https://www.fossic.org/forum.php?mod=misc&action=moddownload&aid=119790",
   "fossicThread": "https://www.fossic.org/thread-22419-1-1.html",
-  "fossicTitle": "[0.98a-RC8] BetterColonies - 更好的殖民地 v0.21.8",
+  "fossicTitle": "[0.98] 更好的殖民地",
   "fossicOrigin": "original"
 }
