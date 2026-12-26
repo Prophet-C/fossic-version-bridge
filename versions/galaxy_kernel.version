@@ -4,10 +4,10 @@
   "modVersion": {
     "major": "0",
     "minor": "80",
-    "patch": "1"
+    "patch": "4"
   },
   "directDownloadURL": "https://www.fossic.org/forum.php?mod=misc&action=moddownload&aid=119200",
   "fossicThread": "https://www.fossic.org/thread-22378-1-1.html",
-  "fossicTitle": "【0.98】（优化大更新！）星核引擎：Starsector 一键式优化 远行星号启动器！",
+  "fossicTitle": "【0.98】（稳定！新战斗渲染！）星核引擎：Starsector 全面一键优化 远行星号启动器！",
   "fossicOrigin": "original"
 }

@@ -1,0 +1,13 @@
+{
+  "masterVersionFile": "https://raw.githubusercontent.com/Prophet-C/fossic-version-bridge/main/versions/ungp_pristine.version",
+  "modName": "ungp_pristine",
+  "modVersion": {
+    "major": "0",
+    "minor": "1",
+    "patch": "1"
+  },
+  "directDownloadURL": "https://www.fossic.org/forum.php?mod=misc&action=moddownload&aid=119980",
+  "fossicThread": "https://www.fossic.org/thread-22443-1-1.html",
+  "fossicTitle": "重生规则拓展-精工试炼",
+  "fossicOrigin": "original"
+}
