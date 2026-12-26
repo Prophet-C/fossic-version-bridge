@@ -1097,11 +1097,11 @@
   "forum": 71,
   "title": "[0.98] 更好的殖民地",
   "edited": "2026-12-26 00:00",
-  "version": "0.22.2",
+  "version": "0.23.1",
   "source": "api",
   "origin": "original",
-  "aid": 119887,
-  "download": "https://www.fossic.org/forum.php?mod=misc&action=moddownload&aid=119887"
+  "aid": 119938,
+  "download": "https://www.fossic.org/forum.php?mod=misc&action=moddownload&aid=119938"
  },
  "bettershipnamedisplay": {
   "id": "BetterShipNameDisplay",
@@ -2931,9 +2931,9 @@
   "id": "galaxy_kernel",
   "thread": "https://www.fossic.org/thread-22378-1-1.html",
   "forum": 71,
-  "title": "【0.98】（较不稳定版）星核引擎：Starsector 一键式优化 远行星号启动器！",
-  "edited": "2026-12-24 00:00",
-  "version": "0.70.1",
+  "title": "【0.98】（优化大更新！）星核引擎：Starsector 一键式优化 远行星号启动器！",
+  "edited": "2026-12-26 00:00",
+  "version": "0.80.1",
   "source": "api",
   "origin": "original",
   "aid": 119200,

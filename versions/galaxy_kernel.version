@@ -3,11 +3,11 @@
   "modName": "galaxy_kernel",
   "modVersion": {
     "major": "0",
-    "minor": "70",
+    "minor": "80",
     "patch": "1"
   },
   "directDownloadURL": "https://www.fossic.org/forum.php?mod=misc&action=moddownload&aid=119200",
   "fossicThread": "https://www.fossic.org/thread-22378-1-1.html",
-  "fossicTitle": "【0.98】（较不稳定版）星核引擎：Starsector 一键式优化 远行星号启动器！",
+  "fossicTitle": "【0.98】（优化大更新！）星核引擎：Starsector 一键式优化 远行星号启动器！",
   "fossicOrigin": "original"
 }
