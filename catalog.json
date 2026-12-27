@@ -1097,11 +1097,11 @@
   "forum": 71,
   "title": "[0.98] 更好的殖民地",
   "edited": "2026-12-27 00:00",
-  "version": "0.23.2",
+  "version": "0.23.10",
   "source": "api",
   "origin": "original",
-  "aid": 120015,
-  "download": "https://www.fossic.org/forum.php?mod=misc&action=moddownload&aid=120015"
+  "aid": 120035,
+  "download": "https://www.fossic.org/forum.php?mod=misc&action=moddownload&aid=120035"
  },
  "bettershipnamedisplay": {
   "id": "BetterShipNameDisplay",
@@ -4559,6 +4559,18 @@
   "aid": 119584,
   "download": "https://www.fossic.org/forum.php?mod=misc&action=moddownload&aid=119584"
  },
+ "mc-ss-mod2026.12.23": {
+  "id": "mc-ss-mod2026.12.23",
+  "thread": "https://www.fossic.org/thread-22407-1-1.html",
+  "forum": 71,
+  "title": "超时空要塞x远行星号Macross in Starsector Fans Mod",
+  "edited": "1970-01-01 07:59",
+  "version": "206.12.27",
+  "source": "api",
+  "origin": "original",
+  "aid": 120033,
+  "download": "https://www.fossic.org/forum.php?mod=misc&action=moddownload&aid=120033"
+ },
  "meatball-wondrous_weapons": {
   "id": "Meatball-Wondrous_Weapons",
   "thread": "https://www.fossic.org/thread-20256-1-1.html",
@@ -5440,8 +5452,8 @@
   "thread": "https://www.fossic.org/thread-22388-1-1.html",
   "forum": 71,
   "title": "[0.98]军官装备（英仙座衣橱）",
-  "edited": "2026-12-25 00:00",
-  "version": "0.41-(2026-12-25-18:26)",
+  "edited": "2026-12-27 00:00",
+  "version": "0.42-(2026-12-27)",
   "source": "api",
   "origin": "original",
   "aid": 119312,
