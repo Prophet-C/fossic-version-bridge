@@ -1,0 +1,13 @@
+{
+  "masterVersionFile": "https://raw.githubusercontent.com/Prophet-C/fossic-version-bridge/main/versions/ness_saw.dl.version",
+  "modName": "ness_saw",
+  "modVersion": {
+    "major": "1",
+    "minor": "28",
+    "patch": "SSS"
+  },
+  "directDownloadURL": "https://www.fossic.org/forum.php?mod=misc&action=moddownload&aid=120190",
+  "fossicThread": "https://www.fossic.org/thread-22473-1-1.html",
+  "fossicTitle": "[0.98.5][C] Nes的内容包 [Nes's SAW] 1.28.SSS",
+  "fossicOrigin": "repost"
+}

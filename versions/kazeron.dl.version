@@ -3,10 +3,11 @@
   "modName": "kazeron",
   "modVersion": {
     "major": "1",
-    "minor": "7",
-    "patch": "0"
+    "minor": "8",
+    "patch": "1"
   },
-  "fossicThread": "https://www.fossic.org/thread-13134-1-1.html",
-  "fossicTitle": "[0.98*] Kazeron 海军 v1.7.0",
+  "directDownloadURL": "https://www.fossic.org/forum.php?mod=misc&action=moddownload&aid=120193",
+  "fossicThread": "https://www.fossic.org/thread-22474-1-1.html",
+  "fossicTitle": "[0.98][C] Kazeron 海军 [Kazeron Navarchy] 1.8.1",
   "fossicOrigin": "repost"
 }

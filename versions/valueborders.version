@@ -2,11 +2,10 @@
   "masterVersionFile": "https://raw.githubusercontent.com/Prophet-C/fossic-version-bridge/main/versions/valueborders.version",
   "modName": "ValueBorders",
   "modVersion": {
-    "major": "1",
-    "minor": "0",
-    "patch": "0"
+    "major": "2026/12/28",
+    "minor": "0"
   },
-  "directDownloadURL": "https://www.fossic.org/forum.php?mod=misc&action=moddownload&aid=111170",
+  "directDownloadURL": "https://www.fossic.org/forum.php?mod=misc&action=moddownload&aid=111172",
   "fossicThread": "https://www.fossic.org/thread-21510-1-1.html",
   "fossicTitle": "【0.98】物品等级/价值边框",
   "fossicOrigin": "original"

@@ -1096,12 +1096,12 @@
   "thread": "https://www.fossic.org/thread-22419-1-1.html",
   "forum": 71,
   "title": "[0.98] 更好的殖民地",
-  "edited": "2026-12-28 00:00",
-  "version": "0.23.23",
+  "edited": "2026-12-29 00:00",
+  "version": "0.23.33",
   "source": "api",
   "origin": "original",
-  "aid": 120113,
-  "download": "https://www.fossic.org/forum.php?mod=misc&action=moddownload&aid=120113"
+  "aid": 120191,
+  "download": "https://www.fossic.org/forum.php?mod=misc&action=moddownload&aid=120191"
  },
  "bettershipnamedisplay": {
   "id": "BetterShipNameDisplay",
@@ -2894,7 +2894,7 @@
  "fwlib": {
   "id": "FWLib",
   "thread": "https://www.fossic.org/thread-21230-1-1.html",
-  "forum": 71,
+  "forum": 46,
   "title": "[前置] FWLib",
   "edited": "2026-09-18 00:00",
   "version": "2.2.5",
@@ -3568,8 +3568,8 @@
   "thread": "https://www.fossic.org/thread-22359-1-1.html",
   "forum": 71,
   "title": "【0.98a-RC8】帝国总理 Imperial Chancellor：战略层自动化框架（长期更新）",
-  "edited": "2026-12-27 00:00",
-  "version": "5.95.7-RC50",
+  "edited": "2026-12-28 00:00",
+  "version": "5.95.7-RC72",
   "source": "api",
   "origin": "original",
   "aid": 119743,
@@ -3865,15 +3865,15 @@
  },
  "kazeron": {
   "id": "kazeron",
-  "thread": "https://www.fossic.org/thread-13134-1-1.html",
+  "thread": "https://www.fossic.org/thread-22474-1-1.html",
   "forum": 60,
-  "title": "[0.98*] Kazeron 海军 v1.7.0",
-  "edited": "2025-09-06 00:00",
-  "version": "1.7.0",
+  "title": "[0.98][C] Kazeron 海军 [Kazeron Navarchy] 1.8.1",
+  "edited": "2026-12-29 00:00",
+  "version": "1.8.1",
   "source": "api",
   "origin": "repost",
-  "aid": null,
-  "download": null
+  "aid": 120193,
+  "download": "https://www.fossic.org/forum.php?mod=misc&action=moddownload&aid=120193"
  },
  "keep_d_mods": {
   "id": "keep_d_mods",
@@ -4421,11 +4421,11 @@
   "forum": 71,
   "title": "额外开局：机魂号",
   "edited": "2026-12-22 00:00",
-  "version": "0.5.16",
+  "version": "0.5.23",
   "source": "api",
   "origin": "original",
-  "aid": 119538,
-  "download": "https://www.fossic.org/forum.php?mod=misc&action=moddownload&aid=119538"
+  "aid": 120154,
+  "download": "https://www.fossic.org/forum.php?mod=misc&action=moddownload&aid=120154"
  },
  "macross_elysion": {
   "id": "macross_elysion",
@@ -5173,15 +5173,15 @@
  },
  "ness_saw": {
   "id": "ness_saw",
-  "thread": "https://www.fossic.org/thread-5450-1-1.html",
+  "thread": "https://www.fossic.org/thread-22473-1-1.html",
   "forum": 60,
-  "title": "[0.951a](扩展) Nes的小船包 Nes's SAW v1.9g",
-  "edited": "2023-02-28 00:00",
-  "version": "1.9g",
+  "title": "[0.98.5][C] Nes的内容包 [Nes's SAW] 1.28.SSS",
+  "edited": "2026-12-28 00:00",
+  "version": "1.28.SSS",
   "source": "api",
   "origin": "repost",
-  "aid": null,
-  "download": null
+  "aid": 120190,
+  "download": "https://www.fossic.org/forum.php?mod=misc&action=moddownload&aid=120190"
  },
  "neutrino": {
   "id": "Neutrino",
@@ -5524,7 +5524,7 @@
   "thread": "https://www.fossic.org/thread-20557-1-1.html",
   "forum": 46,
   "title": "建筑mod:oleg的小建筑",
-  "edited": "2026-12-25 00:00",
+  "edited": "2026-12-28 00:00",
   "version": "2.0",
   "source": "api",
   "origin": "original",
@@ -6436,8 +6436,8 @@
   "thread": "https://www.fossic.org/thread-22381-1-1.html",
   "forum": 71,
   "title": "[0.98] 劲霸惩戒 | 更多惩戒",
-  "edited": "2026-12-26 00:00",
-  "version": "1.1.5",
+  "edited": "2026-12-28 00:00",
+  "version": "1.1.5.2",
   "source": "api",
   "origin": "original",
   "aid": 119209,
@@ -7499,6 +7499,18 @@
   "aid": null,
   "download": null
  },
+ "sqs_chip_system": {
+  "id": "sqs_chip_system",
+  "thread": "https://www.fossic.org/thread-22468-1-1.html",
+  "forum": 71,
+  "title": "【0.98a-RC8】简易芯片系统0.6.3",
+  "edited": "2026-12-28 00:00",
+  "version": "0.6.3",
+  "source": "api",
+  "origin": "original",
+  "aid": 120131,
+  "download": null
+ },
  "ss_miss": {
   "id": "SS_miss",
   "thread": "https://www.fossic.org/thread-21817-1-1.html",
@@ -7564,8 +7576,8 @@
   "thread": "https://www.fossic.org/thread-22112-1-1.html",
   "forum": 46,
   "title": "[0.98a/0.98.5a][优化] SSOptimizer - 加载/生涯/战斗/多线程 性能全面大提升",
-  "edited": "2026-12-27 00:00",
-  "version": "0.7.0",
+  "edited": "2026-12-29 00:00",
+  "version": "0.9.0",
   "source": "api",
   "origin": "original",
   "aid": null,
@@ -7659,8 +7671,8 @@
   "id": "starfg",
   "thread": "https://www.fossic.org/thread-22345-1-1.html",
   "forum": 71,
-  "title": "[0.985][优化] StarFG 1.2.5｜全局帧生成",
-  "edited": "2026-12-25 00:00",
+  "title": "[0.985][优化] StarFG 1.2.5｜全局帧生成｜SSO 扩展 0.1.2",
+  "edited": "2026-12-28 00:00",
   "version": "1.2.5",
   "source": "api",
   "origin": "original",
@@ -7778,7 +7790,7 @@
  "starsector_combat_turbo": {
   "id": "starsector_combat_turbo",
   "thread": "https://www.fossic.org/thread-22374-1-1.html",
-  "forum": 71,
+  "forum": 46,
   "title": "[0.98.5a/0.98a] 多核无损性能优化 v1.0.0 - 战斗与大地图双优化，6核原版AI并行",
   "edited": "2026-12-25 00:00",
   "version": "1.0.0",
@@ -9149,11 +9161,11 @@
   "forum": 46,
   "title": "【0.98】物品等级/价值边框",
   "edited": "2026-10-30 00:00",
-  "version": "1.0.0",
+  "version": "2026/12/28",
   "source": "api",
   "origin": "original",
-  "aid": 111170,
-  "download": "https://www.fossic.org/forum.php?mod=misc&action=moddownload&aid=111170"
+  "aid": 111172,
+  "download": "https://www.fossic.org/forum.php?mod=misc&action=moddownload&aid=111172"
  },
  "van sama woo": {
   "id": "Van sama Woo",

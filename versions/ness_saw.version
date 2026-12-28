@@ -3,9 +3,10 @@
   "modName": "ness_saw",
   "modVersion": {
     "major": "1",
-    "minor": "9g"
+    "minor": "28",
+    "patch": "SSS"
   },
-  "fossicThread": "https://www.fossic.org/thread-5450-1-1.html",
-  "fossicTitle": "[0.951a](扩展) Nes的小船包 Nes's SAW v1.9g",
+  "fossicThread": "https://www.fossic.org/thread-22473-1-1.html",
+  "fossicTitle": "[0.98.5][C] Nes的内容包 [Nes's SAW] 1.28.SSS",
   "fossicOrigin": "repost"
 }
