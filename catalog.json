@@ -1096,12 +1096,12 @@
   "thread": "https://www.fossic.org/thread-22419-1-1.html",
   "forum": 71,
   "title": "[0.98] 更好的殖民地",
-  "edited": "2026-12-27 00:00",
-  "version": "0.23.13",
+  "edited": "2026-12-28 00:00",
+  "version": "0.23.23",
   "source": "api",
   "origin": "original",
-  "aid": 120075,
-  "download": "https://www.fossic.org/forum.php?mod=misc&action=moddownload&aid=120075"
+  "aid": 120113,
+  "download": "https://www.fossic.org/forum.php?mod=misc&action=moddownload&aid=120113"
  },
  "bettershipnamedisplay": {
   "id": "BetterShipNameDisplay",
@@ -4839,13 +4839,13 @@
   "id": "moci_mechlib",
   "thread": "https://www.fossic.org/thread-22386-1-1.html",
   "forum": 71,
-  "title": "[0.98][前置/功能] MechLib v1.1.0",
-  "edited": "2026-12-20 00:00",
-  "version": "1.1.0",
+  "title": "[0.98][前置/功能] MechLib v1.3.3",
+  "edited": "2026-12-28 00:00",
+  "version": "1.3.3",
   "source": "api",
   "origin": "original",
-  "aid": 119310,
-  "download": null
+  "aid": 120101,
+  "download": "https://www.fossic.org/forum.php?mod=misc&action=moddownload&aid=120101"
  },
  "moci_officerpack": {
   "id": "moci_officerpack",
@@ -5450,7 +5450,7 @@
  "officerequip": {
   "id": "officerEquip",
   "thread": "https://www.fossic.org/thread-22388-1-1.html",
-  "forum": 71,
+  "forum": 46,
   "title": "[0.98]军官装备（英仙座衣橱）",
   "edited": "2026-12-27 00:00",
   "version": "0.42-(2026-12-27)",

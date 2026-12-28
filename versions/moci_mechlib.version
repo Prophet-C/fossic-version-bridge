@@ -3,10 +3,11 @@
   "modName": "moci_mechlib",
   "modVersion": {
     "major": "1",
-    "minor": "1",
-    "patch": "0"
+    "minor": "3",
+    "patch": "3"
   },
+  "directDownloadURL": "https://www.fossic.org/forum.php?mod=misc&action=moddownload&aid=120101",
   "fossicThread": "https://www.fossic.org/thread-22386-1-1.html",
-  "fossicTitle": "[0.98][前置/功能] MechLib v1.1.0",
+  "fossicTitle": "[0.98][前置/功能] MechLib v1.3.3",
   "fossicOrigin": "original"
 }
