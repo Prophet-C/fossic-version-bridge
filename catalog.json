@@ -1097,11 +1097,11 @@
   "forum": 71,
   "title": "[0.98] 更好的殖民地",
   "edited": "2026-12-29 00:00",
-  "version": "0.23.33",
+  "version": "0.23.36",
   "source": "api",
   "origin": "original",
-  "aid": 120191,
-  "download": "https://www.fossic.org/forum.php?mod=misc&action=moddownload&aid=120191"
+  "aid": 120209,
+  "download": "https://www.fossic.org/forum.php?mod=misc&action=moddownload&aid=120209"
  },
  "bettershipnamedisplay": {
   "id": "BetterShipNameDisplay",
@@ -1712,8 +1712,8 @@
   "version": "0.3.3",
   "source": "api",
   "origin": "original",
-  "aid": 117322,
-  "download": "https://www.fossic.org/forum.php?mod=misc&action=moddownload&aid=117322"
+  "aid": null,
+  "download": null
  },
  "cosmicon_dice": {
   "id": "cosmicon_dice",
@@ -3568,7 +3568,7 @@
   "thread": "https://www.fossic.org/thread-22359-1-1.html",
   "forum": 71,
   "title": "【0.98a-RC8】帝国总理 Imperial Chancellor：战略层自动化框架（长期更新）",
-  "edited": "2026-12-28 00:00",
+  "edited": "2026-12-29 00:00",
   "version": "5.95.7-RC72",
   "source": "api",
   "origin": "original",
@@ -7503,12 +7503,12 @@
   "id": "sqs_chip_system",
   "thread": "https://www.fossic.org/thread-22468-1-1.html",
   "forum": 71,
-  "title": "【0.98a-RC8】简易芯片系统0.6.3",
-  "edited": "2026-12-28 00:00",
-  "version": "0.6.3",
+  "title": "【0.98a-RC8】简易芯片系统0.6.7 新增合成功能",
+  "edited": "2026-12-29 00:00",
+  "version": "0.6.7",
   "source": "api",
   "origin": "original",
-  "aid": 120131,
+  "aid": 120216,
   "download": null
  },
  "ss_miss": {
