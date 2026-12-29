@@ -1,0 +1,13 @@
+{
+  "masterVersionFile": "https://raw.githubusercontent.com/Prophet-C/fossic-version-bridge/main/versions/dyn_tariff_relation.version",
+  "modName": "dyn_tariff_relation",
+  "modVersion": {
+    "major": "1",
+    "minor": "0",
+    "patch": "0"
+  },
+  "directDownloadURL": "https://www.fossic.org/forum.php?mod=misc&action=moddownload&aid=120243",
+  "fossicThread": "https://www.fossic.org/thread-22483-1-1.html",
+  "fossicTitle": "(0.98)关系关税",
+  "fossicOrigin": "original"
+}

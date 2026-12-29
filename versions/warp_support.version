@@ -1,0 +1,12 @@
+{
+  "masterVersionFile": "https://raw.githubusercontent.com/Prophet-C/fossic-version-bridge/main/versions/warp_support.version",
+  "modName": "warp_support",
+  "modVersion": {
+    "major": "0",
+    "minor": "1",
+    "patch": "0"
+  },
+  "fossicThread": "https://www.fossic.org/thread-22486-1-1.html",
+  "fossicTitle": "跃迁式支援部署——避免出餐口问题",
+  "fossicOrigin": "original"
+}

@@ -1,0 +1,12 @@
+{
+  "masterVersionFile": "https://raw.githubusercontent.com/Prophet-C/fossic-version-bridge/main/versions/meng.version",
+  "modName": "Meng",
+  "modVersion": {
+    "major": "1",
+    "minor": "0",
+    "patch": "0"
+  },
+  "fossicThread": "https://www.fossic.org/thread-18442-1-1.html",
+  "fossicTitle": "[0.98a][C](势力)神之遗卷 [MengGod's legacy]",
+  "fossicOrigin": "original"
+}

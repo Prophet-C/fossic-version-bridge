@@ -1097,11 +1097,11 @@
   "forum": 71,
   "title": "[0.98] 更好的殖民地",
   "edited": "2026-12-29 00:00",
-  "version": "0.23.36",
+  "version": "0.23.44",
   "source": "api",
   "origin": "original",
-  "aid": 120209,
-  "download": "https://www.fossic.org/forum.php?mod=misc&action=moddownload&aid=120209"
+  "aid": 120271,
+  "download": "https://www.fossic.org/forum.php?mod=misc&action=moddownload&aid=120271"
  },
  "bettershipnamedisplay": {
   "id": "BetterShipNameDisplay",
@@ -2218,6 +2218,18 @@
   "origin": "original",
   "aid": null,
   "download": null
+ },
+ "dyn_tariff_relation": {
+  "id": "dyn_tariff_relation",
+  "thread": "https://www.fossic.org/thread-22483-1-1.html",
+  "forum": 71,
+  "title": "(0.98)关系关税",
+  "edited": "2026-12-29 00:00",
+  "version": "1.0.0",
+  "source": "api",
+  "origin": "original",
+  "aid": 120243,
+  "download": "https://www.fossic.org/forum.php?mod=misc&action=moddownload&aid=120243"
  },
  "dynamic_dp": {
   "id": "dynamic_dp",
@@ -3940,7 +3952,7 @@
   "thread": "https://www.fossic.org/thread-12809-1-1.html",
   "forum": 46,
   "title": "天工联合船舶设计局",
-  "edited": "2026-11-06 00:00",
+  "edited": "2026-12-29 00:00",
   "version": "2.5.8",
   "source": "mods.json",
   "origin": "original",
@@ -3952,7 +3964,7 @@
   "thread": "https://www.fossic.org/thread-12809-1-1.html",
   "forum": 46,
   "title": "天工联合船舶设计局",
-  "edited": "2026-11-06 00:00",
+  "edited": "2026-12-29 00:00",
   "version": "0.2",
   "source": "mods.json",
   "origin": "original",
@@ -4607,6 +4619,18 @@
   "aid": 80908,
   "download": null
  },
+ "meng": {
+  "id": "Meng",
+  "thread": "https://www.fossic.org/thread-18442-1-1.html",
+  "forum": 71,
+  "title": "[0.98a][C](势力)神之遗卷 [MengGod's legacy]",
+  "edited": "2026-12-29 00:00",
+  "version": "1.0.0",
+  "source": "api",
+  "origin": "original",
+  "aid": 120239,
+  "download": null
+ },
  "mfga": {
   "id": "MFGA",
   "thread": "https://www.fossic.org/thread-12320-1-1.html",
@@ -5104,8 +5128,8 @@
   "thread": "https://www.fossic.org/thread-22018-1-1.html",
   "forum": 71,
   "title": "[0.985a/0.98a][功能]娜迦的远行星号之旅",
-  "edited": "2026-11-18 00:00",
-  "version": "0.5.1",
+  "edited": "2026-12-29 00:00",
+  "version": "0.5.2",
   "source": "api",
   "origin": "original",
   "aid": 115824,
@@ -7503,12 +7527,12 @@
   "id": "sqs_chip_system",
   "thread": "https://www.fossic.org/thread-22468-1-1.html",
   "forum": 71,
-  "title": "【0.98a-RC8】简易芯片系统0.6.7 新增合成功能",
+  "title": "【0.98a-RC8】简易芯片系统0.6.9 新增合成功能",
   "edited": "2026-12-29 00:00",
-  "version": "0.6.7",
+  "version": "0.6.9",
   "source": "api",
   "origin": "original",
-  "aid": 120216,
+  "aid": 120245,
   "download": null
  },
  "ss_miss": {
@@ -7577,7 +7601,7 @@
   "forum": 46,
   "title": "[0.98a/0.98.5a][优化] SSOptimizer - 加载/生涯/战斗/多线程 性能全面大提升",
   "edited": "2026-12-29 00:00",
-  "version": "0.9.0",
+  "version": "0.9.1",
   "source": "api",
   "origin": "original",
   "aid": null,
@@ -8429,11 +8453,11 @@
   "forum": 71,
   "title": "特斯特星际开拓公司",
   "edited": "2026-12-21 00:00",
-  "version": "0.0.2",
+  "version": "0.0.3",
   "source": "api",
   "origin": "original",
-  "aid": 119422,
-  "download": "https://www.fossic.org/forum.php?mod=misc&action=moddownload&aid=119422"
+  "aid": 120284,
+  "download": "https://www.fossic.org/forum.php?mod=misc&action=moddownload&aid=120284"
  },
  "tewg": {
   "id": "TEWG",
@@ -9394,6 +9418,18 @@
   "origin": "original",
   "aid": 70378,
   "download": "https://www.fossic.org/forum.php?mod=misc&action=moddownload&aid=70378"
+ },
+ "warp_support": {
+  "id": "warp_support",
+  "thread": "https://www.fossic.org/thread-22486-1-1.html",
+  "forum": 71,
+  "title": "跃迁式支援部署——避免出餐口问题",
+  "edited": "2026-12-28 00:00",
+  "version": "0.1.0",
+  "source": "api",
+  "origin": "original",
+  "aid": 120278,
+  "download": null
  },
  "warship girls portrait pack": {
   "id": "Warship Girls Portrait Pack",
