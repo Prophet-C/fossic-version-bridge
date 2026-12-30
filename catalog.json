@@ -7815,13 +7815,13 @@
   "id": "starsector_combat_turbo",
   "thread": "https://www.fossic.org/thread-22374-1-1.html",
   "forum": 46,
-  "title": "[0.98.5a/0.98a] 多核无损性能优化 v1.0.0 - 战斗与大地图双优化，6核原版AI并行",
-  "edited": "2026-12-25 00:00",
-  "version": "1.0.0",
+  "title": "[0.98.5a/0.98a] 多核无损性能优化 v2.0.0 - 战斗与大地图双优化，6核原版AI并行",
+  "edited": "2026-12-30 00:00",
+  "version": "2.0.0",
   "source": "api",
   "origin": "original",
-  "aid": 119862,
-  "download": "https://www.fossic.org/forum.php?mod=misc&action=moddownload&aid=119862"
+  "aid": 120309,
+  "download": "https://www.fossic.org/forum.php?mod=misc&action=moddownload&aid=120309"
  },
  "starsector_extra_hullmod": {
   "id": "starsector_extra_hullmod",

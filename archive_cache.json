@@ -5328,5 +5328,14 @@
 },
 "120284": {
 "error": "File is not a zip file"
+},
+"120309": {
+"mods": [
+{
+"id": "starsector_combat_turbo",
+"name": "多核无损性能优化",
+"version": "2.0.0"
+}
+]
 }
 }
