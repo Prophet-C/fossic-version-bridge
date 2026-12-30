@@ -1,0 +1,13 @@
+{
+  "masterVersionFile": "https://raw.githubusercontent.com/Prophet-C/fossic-version-bridge/main/versions/refit_deltas.version",
+  "modName": "refit_deltas",
+  "modVersion": {
+    "major": "0",
+    "minor": "3",
+    "patch": "0"
+  },
+  "directDownloadURL": "https://www.fossic.org/forum.php?mod=misc&action=moddownload&aid=120316",
+  "fossicThread": "https://www.fossic.org/thread-22488-1-1.html",
+  "fossicTitle": "【0.98】简易武器修正显示",
+  "fossicOrigin": "original"
+}

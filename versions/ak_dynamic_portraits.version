@@ -3,7 +3,8 @@
   "modName": "ak_dynamic_portraits",
   "modVersion": {
     "major": "1",
-    "minor": "0"
+    "minor": "0",
+    "patch": "7"
   },
   "directDownloadURL": "https://www.fossic.org/forum.php?mod=misc&action=moddownload&aid=118452",
   "fossicThread": "https://www.fossic.org/thread-22275-1-1.html",
