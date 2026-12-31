@@ -1096,12 +1096,12 @@
   "thread": "https://www.fossic.org/thread-22419-1-1.html",
   "forum": 71,
   "title": "[0.98] 更好的殖民地",
-  "edited": "2026-12-30 00:00",
-  "version": "0.24.3",
+  "edited": "2026-12-31 00:00",
+  "version": "0.24.15",
   "source": "api",
   "origin": "original",
-  "aid": null,
-  "download": null
+  "aid": 120365,
+  "download": "https://www.fossic.org/forum.php?mod=misc&action=moddownload&aid=120365"
  },
  "bettershipnamedisplay": {
   "id": "BetterShipNameDisplay",
@@ -2860,8 +2860,8 @@
   "thread": "https://www.fossic.org/thread-20142-1-1.html",
   "forum": 46,
   "title": "[0.98]狐狐船包！(移动殖民地！)",
-  "edited": "2026-12-27 00:00",
-  "version": "1.5.85",
+  "edited": "2026-12-31 00:00",
+  "version": "1.5.9",
   "source": "api",
   "origin": "original",
   "aid": 80642,
@@ -4751,6 +4751,18 @@
   "aid": null,
   "download": null
  },
+ "miningmetrics": {
+  "id": "miningmetrics",
+  "thread": "https://www.fossic.org/thread-22433-1-1.html",
+  "forum": 71,
+  "title": "[0.98] 采矿指标",
+  "edited": "2026-12-31 00:00",
+  "version": "0.6.0",
+  "source": "api",
+  "origin": "original",
+  "aid": 120361,
+  "download": "https://www.fossic.org/forum.php?mod=misc&action=moddownload&aid=120361"
+ },
  "mirror_battle_bgm": {
   "id": "Mirror_Battle_Bgm",
   "thread": "https://www.fossic.org/thread-17162-1-1.html",
@@ -6459,8 +6471,8 @@
   "id": "re_retribution",
   "thread": "https://www.fossic.org/thread-22381-1-1.html",
   "forum": 71,
-  "title": "[0.98] 劲霸惩戒 | 更多惩戒",
-  "edited": "2026-12-28 00:00",
+  "title": "[0.98] 劲霸惩戒 | 惩戒船包",
+  "edited": "2026-12-31 00:00",
   "version": "1.1.5.2",
   "source": "api",
   "origin": "original",
