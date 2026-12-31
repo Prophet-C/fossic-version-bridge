@@ -1,0 +1,13 @@
+{
+  "masterVersionFile": "https://raw.githubusercontent.com/Prophet-C/fossic-version-bridge/main/versions/sotgs.version",
+  "modName": "SotGS",
+  "modVersion": {
+    "major": "0",
+    "minor": "2",
+    "patch": "0"
+  },
+  "directDownloadURL": "https://www.fossic.org/forum.php?mod=misc&action=moddownload&aid=120369",
+  "fossicThread": "https://www.fossic.org/thread-22492-1-1.html",
+  "fossicTitle": "【0.98】归寂遗民0.2.0（雷霆大鸟实装，变形！）",
+  "fossicOrigin": "original"
+}

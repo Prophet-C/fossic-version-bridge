@@ -1,0 +1,12 @@
+{
+  "masterVersionFile": "https://raw.githubusercontent.com/Prophet-C/fossic-version-bridge/main/versions/su_concord.version",
+  "modName": "su_Concord",
+  "modVersion": {
+    "major": "3",
+    "minor": "1",
+    "patch": "1b"
+  },
+  "fossicThread": "https://www.fossic.org/thread-4240-1-1.html",
+  "fossicTitle": "[0.95.1][C][前置]远行星号统合部",
+  "fossicOrigin": "original"
+}
