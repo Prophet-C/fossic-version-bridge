@@ -2,12 +2,12 @@
   "masterVersionFile": "https://raw.githubusercontent.com/Prophet-C/fossic-version-bridge/main/versions/realistic_flavor_combat.version",
   "modName": "realistic_flavor_combat",
   "modVersion": {
-    "major": "1",
-    "minor": "2",
-    "patch": "1"
+    "major": "2",
+    "minor": "0",
+    "patch": "0"
   },
-  "directDownloadURL": "https://www.fossic.org/forum.php?mod=misc&action=moddownload&aid=119465",
+  "directDownloadURL": "https://www.fossic.org/forum.php?mod=misc&action=moddownload&aid=120455",
   "fossicThread": "https://www.fossic.org/thread-22389-1-1.html",
-  "fossicTitle": "[0.98]现实风味战斗 1.2.1",
+  "fossicTitle": "[0.98]现实风味战斗 2.0.0",
   "fossicOrigin": "original"
 }
