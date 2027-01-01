@@ -1,0 +1,13 @@
+{
+  "masterVersionFile": "https://raw.githubusercontent.com/Prophet-C/fossic-version-bridge/main/versions/star_eater.version",
+  "modName": "star_eater",
+  "modVersion": {
+    "major": "0",
+    "minor": "1",
+    "patch": "3"
+  },
+  "directDownloadURL": "https://www.fossic.org/forum.php?mod=misc&action=moddownload&aid=120470",
+  "fossicThread": "https://www.fossic.org/thread-22500-1-1.html",
+  "fossicTitle": "焚天神兵",
+  "fossicOrigin": "original"
+}

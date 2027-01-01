@@ -3,11 +3,11 @@
   "modName": "starsector_combat_turbo",
   "modVersion": {
     "major": "2",
-    "minor": "0",
+    "minor": "1",
     "patch": "0"
   },
-  "directDownloadURL": "https://www.fossic.org/forum.php?mod=misc&action=moddownload&aid=120309",
+  "directDownloadURL": "https://www.fossic.org/forum.php?mod=misc&action=moddownload&aid=120548",
   "fossicThread": "https://www.fossic.org/thread-22374-1-1.html",
-  "fossicTitle": "[0.98.5a/0.98a] 多核无损性能优化 v2.0.0 - 战斗与大地图双优化，6核原版AI并行",
+  "fossicTitle": "[0.98.5a/0.98a] 多核无损性能优化 v2.1.0 - 战斗与大地图双优化，6核原版AI并行",
   "fossicOrigin": "original"
 }
