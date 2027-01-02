@@ -256,12 +256,12 @@
   "thread": "https://www.fossic.org/thread-22499-1-1.html",
   "forum": 71,
   "title": "AI改修增强版",
-  "edited": "2027-01-01 00:00",
-  "version": "2.2.12",
+  "edited": "2027-01-02 00:00",
+  "version": "2.2.13",
   "source": "api",
   "origin": "original",
-  "aid": 120444,
-  "download": null
+  "aid": 120556,
+  "download": "https://www.fossic.org/forum.php?mod=misc&action=moddownload&aid=120556"
  },
  "aiwar": {
   "id": "aiwar",
@@ -2909,7 +2909,7 @@
   "forum": 46,
   "title": "[前置] FWLib",
   "edited": "2026-09-18 00:00",
-  "version": "2.2.5",
+  "version": "2.2.6",
   "source": "api",
   "origin": "original",
   "aid": 107980,
@@ -3783,13 +3783,13 @@
   "id": "JKF",
   "thread": "https://www.fossic.org/thread-6096-1-1.html",
   "forum": 46,
-  "title": "[C][0.95.1][0.96][0.97][0.98]极客联盟 - 1.4.0",
-  "edited": "2026-11-09 00:00",
+  "title": "[C][0.95.1][0.96][0.97][0.98]E[0.985]极客联盟 - 1.4.0",
+  "edited": "2027-01-02 00:00",
   "version": "1.4.0",
   "source": "api",
   "origin": "original",
-  "aid": 61656,
-  "download": "https://www.fossic.org/forum.php?mod=misc&action=moddownload&aid=61656"
+  "aid": 120555,
+  "download": "https://www.fossic.org/forum.php?mod=misc&action=moddownload&aid=120555"
  },
  "juggernaut": {
   "id": "Juggernaut",
@@ -3857,7 +3857,7 @@
   "forum": 71,
   "title": "[0.98] [C] 卡连（重制版）",
   "edited": "2026-12-07 00:00",
-  "version": "2.2.4",
+  "version": "2.2.6",
   "source": "api",
   "origin": "original",
   "aid": 108011,
@@ -6533,11 +6533,11 @@
   "forum": 71,
   "title": "[0.98]现实风味战斗 2.0.0",
   "edited": "2027-01-01 00:00",
-  "version": "2.0.0",
+  "version": "2.0.1",
   "source": "api",
   "origin": "original",
-  "aid": 120455,
-  "download": "https://www.fossic.org/forum.php?mod=misc&action=moddownload&aid=120455"
+  "aid": null,
+  "download": null
  },
  "realisticcombat": {
   "id": "RealisticCombat",
@@ -7648,12 +7648,12 @@
   "thread": "https://www.fossic.org/thread-22112-1-1.html",
   "forum": 46,
   "title": "[0.98a/0.98.5a][优化] SSOptimizer - 划时代的性能优化项目",
-  "edited": "2027-01-01 00:00",
-  "version": "0.9.10",
+  "edited": "2027-01-02 00:00",
+  "version": "0.9.11",
   "source": "api",
   "origin": "original",
-  "aid": 118693,
-  "download": "https://www.fossic.org/forum.php?mod=misc&action=moddownload&aid=118693"
+  "aid": null,
+  "download": null
  },
  "ssv": {
   "id": "SSV",
@@ -9604,7 +9604,7 @@
   "thread": "https://www.fossic.org/thread-22171-1-1.html",
   "forum": 60,
   "title": "[0.98][0.985]浩瀚银河豪华版 Wide Horizons",
-  "edited": "2026-12-25 00:00",
+  "edited": "2027-01-02 00:00",
   "version": "1.5.1d",
   "source": "api",
   "origin": "repost",
@@ -9897,6 +9897,18 @@
   "source": "api",
   "origin": "original",
   "aid": null,
+  "download": null
+ },
+ "ywj_toys": {
+  "id": "ywj_toys",
+  "thread": "https://www.fossic.org/thread-22505-1-1.html",
+  "forum": 71,
+  "title": "ywj的玩具",
+  "edited": "2027-01-02 00:00",
+  "version": "1.0.0",
+  "source": "api",
+  "origin": "original",
+  "aid": 120554,
   "download": null
  },
  "ywj_work": {

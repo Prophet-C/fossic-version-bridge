@@ -4,8 +4,9 @@
   "modVersion": {
     "major": "2",
     "minor": "2",
-    "patch": "12"
+    "patch": "13"
   },
+  "directDownloadURL": "https://www.fossic.org/forum.php?mod=misc&action=moddownload&aid=120556",
   "fossicThread": "https://www.fossic.org/thread-22499-1-1.html",
   "fossicTitle": "AI改修增强版",
   "fossicOrigin": "original"
